@@ -56,7 +56,7 @@ Assessment Page, Assessment Result, dan Consultant Dashboard.
 | [**Backend**](./sanedu-backend/) | <img src="https://skillicons.dev/icons?i=nodejs,express,ts" height="32" alt="Node.js, Express, TypeScript"><br>Node.js · Express · TypeScript · JWT · Zod |
 | [**Generative AI**](./sanedu-ai/) | <img src="https://skillicons.dev/icons?i=python,fastapi" height="32" alt="Python, FastAPI"> <img src="https://cdn.simpleicons.org/googlegemini/4285F4" height="32" alt="Google Gemini"><br>Python · FastAPI · GPT-OSS 120B via Groq · Gemini via Google Gen AI SDK |
 | [**Data Science**](./sanedu-ds/) | <img src="https://skillicons.dev/icons?i=python" height="32" alt="Python"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" height="32" alt="Jupyter"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="32" alt="pandas"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="32" alt="NumPy"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" height="32" alt="Matplotlib"><br>Python · Jupyter · pandas · NumPy · Matplotlib · Seaborn |
-| **Database & Infrastructure** | <img src="https://skillicons.dev/icons?i=postgres,docker,vercel" height="32" alt="PostgreSQL, Docker, Vercel"> <img src="https://cdn.simpleicons.org/drizzle/C5F74F" height="32" alt="Drizzle ORM"><br>PostgreSQL · Docker · Vercel · Drizzle ORM |
+| **Database & Infrastructure** | <img src="https://skillicons.dev/icons?i=postgres,docker,vercel" height="32" alt="PostgreSQL, Docker, Vercel"> <img src="https://cdn.simpleicons.org/railway/2563EB" height="32" alt="Railway"><br>PostgreSQL · node-postgres (`pg`) · Docker · Vercel · Railway |
 
 ## Repository Structure
 
@@ -172,9 +172,11 @@ Gunakan `.env.local` untuk frontend dan `.env` untuk backend serta layanan AI. S
 
 ## Deployment
 
-| Service | Platform | URL |
+| Service | Platform | Public URL |
 | --- | --- | --- |
 | Frontend | Vercel | [sanedu-rust.vercel.app](https://sanedu-rust.vercel.app/) |
+| Backend API | Railway | — |
+| Generative AI | Railway | — |
 
 ## Development Team
 
