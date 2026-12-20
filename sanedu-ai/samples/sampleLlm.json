@@ -1,0 +1,102 @@
+{
+  "assessment_id": "00000000-0000-4000-8000-000000000001",
+  "test": {
+    "code": "MINAT_BAKAT_V1",
+    "version": "1.0"
+  },
+  "scores": [
+    {
+      "dimension_code": "KIN",
+      "dimension_name": "Kinestetik",
+      "score": 12,
+      "max_score": 25
+    },
+    {
+      "dimension_code": "EKS",
+      "dimension_name": "Eksistensial",
+      "score": 12,
+      "max_score": 25
+    },
+    {
+      "dimension_code": "INTER",
+      "dimension_name": "Interpersonal",
+      "score": 12,
+      "max_score": 25
+    },
+    {
+      "dimension_code": "INTRA",
+      "dimension_name": "Intrapersonal",
+      "score": 12,
+      "max_score": 25
+    },
+    {
+      "dimension_code": "LOG",
+      "dimension_name": "Logika Matematika",
+      "score": 22,
+      "max_score": 25
+    },
+    {
+      "dimension_code": "MUS",
+      "dimension_name": "Musikal",
+      "score": 12,
+      "max_score": 25
+    },
+    {
+      "dimension_code": "NAT",
+      "dimension_name": "Naturalis",
+      "score": 12,
+      "max_score": 25
+    },
+    {
+      "dimension_code": "SPA",
+      "dimension_name": "Visual Spasial",
+      "score": 12,
+      "max_score": 25
+    },
+    {
+      "dimension_code": "VER",
+      "dimension_name": "Verbal Linguistik",
+      "score": 12,
+      "max_score": 25
+    },
+    {
+      "dimension_code": "R",
+      "dimension_name": "Realistic",
+      "score": 2,
+      "max_score": 10
+    },
+    {
+      "dimension_code": "I",
+      "dimension_name": "Investigative",
+      "score": 6,
+      "max_score": 10
+    },
+    {
+      "dimension_code": "A",
+      "dimension_name": "Artistic",
+      "score": 2,
+      "max_score": 10
+    },
+    {
+      "dimension_code": "S",
+      "dimension_name": "Social",
+      "score": 2,
+      "max_score": 10
+    },
+    {
+      "dimension_code": "E",
+      "dimension_name": "Enterprising",
+      "score": 2,
+      "max_score": 10
+    },
+    {
+      "dimension_code": "C",
+      "dimension_name": "Conventional",
+      "score": 2,
+      "max_score": 10
+    }
+  ],
+  "options": {
+    "max_recommendations": 3
+  }
+}

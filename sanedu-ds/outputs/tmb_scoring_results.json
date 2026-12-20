@@ -1,0 +1,234 @@
+[
+    {
+        "participant_id": 1,
+        "bakat": {
+            "highest_score": 15,
+            "top_categories": [
+                "Intrapersonal"
+            ]
+        },
+        "minat": {
+            "highest_score": 23,
+            "top_categories": [
+                "A"
+            ]
+        }
+    },
+    {
+        "participant_id": 2,
+        "bakat": {
+            "highest_score": 11,
+            "top_categories": [
+                "Intrapersonal",
+                "Logic Match"
+            ]
+        },
+        "minat": {
+            "highest_score": 13,
+            "top_categories": [
+                "I"
+            ]
+        }
+    },
+    {
+        "participant_id": 3,
+        "bakat": {
+            "highest_score": 12,
+            "top_categories": [
+                "Kinestetik",
+                "Logic Match"
+            ]
+        },
+        "minat": {
+            "highest_score": 13,
+            "top_categories": [
+                "S"
+            ]
+        }
+    },
+    {
+        "participant_id": 4,
+        "bakat": {
+            "highest_score": 14,
+            "top_categories": [
+                "Interpersonal",
+                "Spasial"
+            ]
+        },
+        "minat": {
+            "highest_score": 26,
+            "top_categories": [
+                "I"
+            ]
+        }
+    },
+    {
+        "participant_id": 5,
+        "bakat": {
+            "highest_score": 14,
+            "top_categories": [
+                "Intrapersonal"
+            ]
+        },
+        "minat": {
+            "highest_score": 14,
+            "top_categories": [
+                "S"
+            ]
+        }
+    },
+    {
+        "participant_id": 6,
+        "bakat": {
+            "highest_score": 15,
+            "top_categories": [
+                "Musical"
+            ]
+        },
+        "minat": {
+            "highest_score": 30,
+            "top_categories": [
+                "S"
+            ]
+        }
+    },
+    {
+        "participant_id": 7,
+        "bakat": {
+            "highest_score": 15,
+            "top_categories": [
+                "Kinestetik",
+                "Interpersonal",
+                "Intrapersonal"
+            ]
+        },
+        "minat": {
+            "highest_score": 31,
+            "top_categories": [
+                "I"
+            ]
+        }
+    },
+    {
+        "participant_id": 8,
+        "bakat": {
+            "highest_score": 13,
+            "top_categories": [
+                "Intrapersonal"
+            ]
+        },
+        "minat": {
+            "highest_score": 23,
+            "top_categories": [
+                "S"
+            ]
+        }
+    },
+    {
+        "participant_id": 9,
+        "bakat": {
+            "highest_score": 15,
+            "top_categories": [
+                "Interpersonal"
+            ]
+        },
+        "minat": {
+            "highest_score": 15,
+            "top_categories": [
+                "S"
+            ]
+        }
+    },
+    {
+        "participant_id": 10,
+        "bakat": {
+            "highest_score": 15,
+            "top_categories": [
+                "Intrapersonal"
+            ]
+        },
+        "minat": {
+            "highest_score": 12,
+            "top_categories": [
+                "S"
+            ]
+        }
+    },
+    {
+        "participant_id": 11,
+        "bakat": {
+            "highest_score": 14,
+            "top_categories": [
+                "Kinestetik",
+                "Interpersonal",
+                "Logic Match"
+            ]
+        },
+        "minat": {
+            "highest_score": 28,
+            "top_categories": [
+                "E"
+            ]
+        }
+    },
+    {
+        "participant_id": 12,
+        "bakat": {
+            "highest_score": 10,
+            "top_categories": [
+                "Verbal"
+            ]
+        },
+        "minat": {
+            "highest_score": 12,
+            "top_categories": [
+                "I"
+            ]
+        }
+    },
+    {
+        "participant_id": 13,
+        "bakat": {
+            "highest_score": 14,
+            "top_categories": [
+                "Verbal"
+            ]
+        },
+        "minat": {
+            "highest_score": 5,
+            "top_categories": [
+                "I"
+            ]
+        }
+    },
+    {
+        "participant_id": 14,
+        "bakat": {
+            "highest_score": 14,
+            "top_categories": [
+                "Logic Match"
+            ]
+        },
+        "minat": {
+            "highest_score": 11,
+            "top_categories": [
+                "S"
+            ]
+        }
+    },
+    {
+        "participant_id": 15,
+        "bakat": {
+            "highest_score": 15,
+            "top_categories": [
+                "Spasial"
+            ]
+        },
+        "minat": {
+            "highest_score": 27,
+            "top_categories": [
+                "I"
+            ]
+        }
+    }
+]

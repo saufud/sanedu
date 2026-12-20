@@ -1,0 +1,7 @@
+pandas
+python-dotenv
+pinecone>=11
+pytest
+fastapi
+uvicorn
+google-genai

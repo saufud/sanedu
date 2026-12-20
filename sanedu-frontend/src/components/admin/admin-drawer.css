@@ -1,0 +1,53 @@
+.sanedu-admin-drawer {
+  --drawer-offset: 100%;
+  translate: var(--drawer-offset) 0;
+  opacity: 0;
+  transition:
+    translate 240ms ease,
+    opacity 240ms ease,
+    display 240ms allow-discrete,
+    overlay 240ms allow-discrete;
+}
+
+.sanedu-admin-drawer[data-side='left'] {
+  --drawer-offset: -100%;
+}
+
+.sanedu-admin-drawer[open] {
+  translate: none;
+  opacity: 1;
+}
+
+.sanedu-admin-drawer::backdrop {
+  background-color: transparent;
+  transition:
+    background-color 240ms ease,
+    display 240ms allow-discrete,
+    overlay 240ms allow-discrete;
+}
+
+.sanedu-admin-drawer[open]::backdrop {
+  background-color: rgb(10 25 49 / 42%);
+}
+
+@starting-style {
+  .sanedu-admin-drawer[open] {
+    translate: var(--drawer-offset) 0;
+    opacity: 0;
+  }
+
+  .sanedu-admin-drawer[open]::backdrop {
+    background-color: transparent;
+  }
+}
+
+body:has(.sanedu-admin-drawer:modal) {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sanedu-admin-drawer,
+  .sanedu-admin-drawer::backdrop {
+    transition: none;
+  }
+}

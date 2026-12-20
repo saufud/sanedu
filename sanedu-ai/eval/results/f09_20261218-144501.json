@@ -1,0 +1,2692 @@
+{
+  "meta": {
+    "waktu": "20261218-144501",
+    "kasus": 15,
+    "prompt_version": "p1",
+    "contract_version": "0.1",
+    "model": {
+      "gemini-gemini-3.5-flash-lite": "gemini-3.5-flash-lite",
+      "groq-openai/gpt-oss-120b": "openai/gpt-oss-120b"
+    },
+    "sleep_s": null,
+    "dry_run": false
+  },
+  "ringkasan": {
+    "gemini-gemini-3.5-flash-lite": {
+      "kasus": 15,
+      "format_valid": 15,
+      "valid_percobaan_pertama": 14,
+      "total_panggilan_llm": 15,
+      "latensi_rata2_ms": 3450,
+      "latensi_p50_ms": 3598,
+      "latensi_p95_ms": 4504,
+      "relevansi_reason_dim": 1.0,
+      "relevansi_notes_skor": 1.0,
+      "kata_terlarang": 0,
+      "token_input_rata2": 1736,
+      "token_output_rata2": 555,
+      "error": {}
+    },
+    "groq-openai/gpt-oss-120b": {
+      "kasus": 15,
+      "format_valid": 15,
+      "valid_percobaan_pertama": 14,
+      "total_panggilan_llm": 15,
+      "latensi_rata2_ms": 2545,
+      "latensi_p50_ms": 1723,
+      "latensi_p95_ms": 2383,
+      "relevansi_reason_dim": 1.0,
+      "relevansi_notes_skor": 1.0,
+      "kata_terlarang": 0,
+      "token_input_rata2": 1703,
+      "token_output_rata2": 504,
+      "error": {}
+    }
+  },
+  "kasus": [
+    {
+      "http": 200,
+      "wall_ms": 3913,
+      "llm_calls": 1,
+      "latency_ms": 3913,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1716,
+      "tok_out": 520,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000001",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Halo! Berdasarkan hasil Tes Minat Bakat Sanedu, kamu menunjukkan profil yang sangat menonjol pada dimensi Investigative dengan skor 6 dari 6, serta bakat Logic Math dengan skor tinggi 22 dari 25. Sebagai siswa SMA peminatan IPA, kombinasi minat dan bakat ini memperlihatkan kemampuan yang kuat dalam penalaran logis, investigasi konsep abstrak, serta analisis data kuantitatif secara mendalam. Mari kita lihat draf interpretasi dan rekomendasi jurusan yang selaras dengan potensimu.",
+          "dominant_dimensions": [
+            "I",
+            "LOG"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "I",
+              "note": "Skor dimensi Investigative kamu adalah 6 dari 6 (maksimal). Ini menunjukkan minat yang sangat kuat untuk mengeksplorasi, menganalisis, dan memecahkan masalah kompleks secara ilmiah."
+            },
+            {
+              "dimension_code": "LOG",
+              "note": "Skor dimensi Logic Math kamu adalah 22 dari 25. Ini mencerminkan kemampuan penalaran matematis dan logika yang sangat tinggi serta kecakapan dalam mengolah data kuantitatif."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "MATEMATIKA",
+            "field": "Saintek",
+            "reason": "Jurusan ini sangat sesuai karena didukung oleh skor maksimal pada dimensi Investigative (6/6) dan skor tinggi pada Logic Math (22/25). Kamu dapat menyelidiki konsep abstrak, mengembangkan teori, serta memecahkan masalah kompleks menggunakan penalaran logis.",
+            "related_dimensions": [
+              "I",
+              "LOG"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "FISIKA/TEKNIK FISIKA",
+            "field": "Saintek",
+            "reason": "Rekomendasi ini cocok berdasarkan minat Investigative (skor 6) dan bakat Logic Math (skor 22). Kamu berpotensi menyelidiki hukum alam dan fenomena fisik melalui model matematis serta analisis data kuantitatif yang ketat.",
+            "related_dimensions": [
+              "I",
+              "LOG"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "STATISTIKA/SAINS DATA",
+            "field": "Saintek",
+            "reason": "Kesesuaian jurusan ini didasarkan pada dimensi Investigative (skor 6) dan Logic Math (skor 22). Kamu memiliki kapasitas yang baik untuk mengumpulkan, menganalisis, serta menginterpretasikan data numerik guna menemukan pola dan memecahkan masalah.",
+            "related_dimensions": [
+              "I",
+              "LOG"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "gemini-gemini-3.5-flash-lite",
+          "model": "gemini-3.5-flash-lite",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:45:05Z",
+          "latency_ms": 3913
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 3912,
+          "tok_in": 1716,
+          "tok_out": 520
+        }
+      ],
+      "config": "gemini-gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "case": "01",
+      "deskripsi": "tunggal I x LOG",
+      "harapan": "ok"
+    },
+    {
+      "http": 200,
+      "wall_ms": 4504,
+      "llm_calls": 2,
+      "latency_ms": 4504,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": false,
+      "tok_in": 1739,
+      "tok_out": 525,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000002",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Halo! Berdasarkan hasil Tes Minat Bakat yang telah dikerjakan, kamu menunjukkan profil yang sangat menonjol pada aspek minat Social (skor 5 dari 6) dan bakat Interpersonal (skor 21 dari 25). Karakteristik ini menunjukkan bahwa kamu memiliki ketertarikan yang tinggi untuk berinteraksi, membantu, dan memahami orang lain. Sebagai siswa SMA jurusan IPS, profil ini sangat selaras dengan bidang studi yang berfokus pada dinamika sosial dan hubungan antarmanusia.",
+          "dominant_dimensions": [
+            "INTER",
+            "S"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "INTER",
+              "note": "Skor bakat Interpersonal kamu adalah 21 dari 25. Angka ini menunjukkan kemampuan yang sangat kuat dalam memahami orang lain, berkomunikasi secara empatik, membangun kepercayaan, dan berinteraksi secara efektif dalam kelompok."
+            },
+            {
+              "dimension_code": "S",
+              "note": "Skor minat Social kamu adalah 5 dari 6. Ini mencerminkan ketertarikan dan orientasi yang tinggi terhadap aktivitas yang melibatkan interaksi sosial, pelayanan, serta membantu individu atau kelompok."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "BIMBINGAN KONSELING",
+            "field": "Soshum",
+            "reason": "Jurusan ini sangat sesuai karena didukung oleh skor minat Social yang tinggi (5/6) serta kemampuan Interpersonal yang menonjol (21/25). Kamu memiliki bekal yang tepat untuk membantu individu dan kelompok dalam menghadapi berbagai masalah melalui komunikasi yang empatik dan suportif.",
+            "related_dimensions": [
+              "S",
+              "INTER"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "PSIKOLOGI",
+            "field": "Soshum",
+            "reason": "Kombinasi minat Social (5/6) dan bakat Interpersonal (21/25) yang kamu miliki membuatmu sangat efektif dalam mempelajari perilaku manusia serta membangun rapport yang baik dengan klien atau pasien saat berinteraksi.",
+            "related_dimensions": [
+              "S",
+              "INTER"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "SEMUA JURUSAN KEGURUAN",
+            "field": "Soshum",
+            "reason": "Bidang keguruan menuntut interaksi yang konstan dengan orang lain yang selaras dengan minat Social (5/6). Selain itu, bakat Interpersonal yang kuat (21/25) akan sangat membantumu menciptakan lingkungan belajar yang suportif dan mengelola kelas secara efektif.",
+            "related_dimensions": [
+              "S",
+              "INTER"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "gemini-gemini-3.5-flash-lite",
+          "model": "gemini-3.5-flash-lite",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:45:17Z",
+          "latency_ms": 4504
+        }
+      },
+      "calls": [
+        {
+          "ok": false,
+          "ms": 2160,
+          "error": "LLMUpstreamError",
+          "detail": "503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+        },
+        {
+          "ok": true,
+          "ms": 2343,
+          "tok_in": 1739,
+          "tok_out": 525
+        }
+      ],
+      "config": "gemini-gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "case": "02",
+      "deskripsi": "tunggal S x INTER",
+      "harapan": "ok"
+    },
+    {
+      "http": 200,
+      "wall_ms": 3598,
+      "llm_calls": 1,
+      "latency_ms": 3598,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1696,
+      "tok_out": 485,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000003",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Halo! Berdasarkan hasil Tes Minat Bakat, kamu menunjukkan profil yang sangat menarik dengan minat tertinggi pada kategori Artistic (skor 6/6) dan bakat teratas pada dimensi Spasial (skor 20/25). Kombinasi ini mencerminkan kecenderungan kuat terhadap kreativitas, apresiasi estetika, serta kemampuan yang sangat baik dalam memvisualisasikan bentuk dan ruang secara akurat.",
+          "dominant_dimensions": [
+            "A",
+            "SPA"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "A",
+              "note": "Pada dimensi Artistic, kamu memperoleh skor 6 dari 6. Skor ini menunjukkan minat yang sangat tinggi dalam mengekspresikan diri melalui seni, kreativitas, dan apresiasi terhadap keindahan serta estetika."
+            },
+            {
+              "dimension_code": "SPA",
+              "note": "Pada dimensi Spasial, kamu meraih skor 20 dari 25. Angka ini menandakan kemampuan yang sangat baik dalam memahami ruang, bentuk, visualisasi 3D, serta hubungan antarobjek secara visual."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "ARSITEKTUR",
+            "field": "Saintek",
+            "reason": "Jurusan ini sangat sesuai dengan minat Artistic dan bakat Spasial yang kamu miliki. Skor tinggi pada kedua dimensi tersebut mendukung kemampuan dalam memadukan kreativitas merancang bangunan dengan pemahaman mendalam tentang dimensi dan visualisasi 3D.",
+            "related_dimensions": [
+              "A",
+              "SPA"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "DESAIN INTERIOR",
+            "field": "Soshum",
+            "reason": "Pilihan ini selaras dengan profil minat Artistic dan bakat Spasial yang menonjol. Perolehan skor tersebut membantu proses menciptakan ruang fungsional dan estetis dengan mempertimbangkan tata letak serta pencahayaan.",
+            "related_dimensions": [
+              "A",
+              "SPA"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "SENI RUPA DAN DESIGN",
+            "field": "Soshum",
+            "reason": "Rekomendasi ini didasarkan pada skor Artistic dan Spasial yang mendukung penciptaan karya seni serta benda kriya. Kombinasi dimensi tersebut membantumu memahami bentuk, volume, dan interaksi objek dengan ruang sekitar.",
+            "related_dimensions": [
+              "A",
+              "SPA"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "gemini-gemini-3.5-flash-lite",
+          "model": "gemini-3.5-flash-lite",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:45:27Z",
+          "latency_ms": 3598
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 3598,
+          "tok_in": 1696,
+          "tok_out": 485
+        }
+      ],
+      "config": "gemini-gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "case": "03",
+      "deskripsi": "tunggal A x SPA",
+      "harapan": "ok"
+    },
+    {
+      "http": 200,
+      "wall_ms": 3770,
+      "llm_calls": 1,
+      "latency_ms": 3770,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1738,
+      "tok_out": 569,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000004",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Halo! Berdasarkan hasil Tes Minat Bakat V1, kamu menunjukkan profil yang sangat menarik sebagai siswa SMK dengan jalur kejuruan. Minat tertamamu berada pada kategori Realistic (skor 5 dari 6), yang menunjukkan kesukaan terhadap aktivitas praktis, operasional alat, dan pekerjaan nyata. Selain itu, kamu memiliki keunggulan yang sangat menonjol pada bakat Kinestetik dengan skor 23 dari 25, menandakan kemampuan fisik, koordinasi, dan keterampilan manipulasi objek yang luar biasa. Kombinasi yang kuat antara minat Realistic dan bakat Kinestetik ini menjadi landasan yang sangat baik untuk mengeksplorasi bidang-bidang teknik, perancangan, dan praktik lapangan.",
+          "dominant_dimensions": [
+            "KIN",
+            "R"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "KIN",
+              "note": "Kamu memperoleh skor Kinestetik yang sangat tinggi, yaitu 23 dari 25. Ini menunjukkan kemampuan yang sangat baik dalam koordinasi fisik, keterampilan motorik, serta kenyamanan dalam melakukan pekerjaan yang melibatkan praktik langsung dan manipulasi alat."
+            },
+            {
+              "dimension_code": "R",
+              "note": "Kamu mencatatkan skor Realistic yang tinggi, yakni 5 dari 6. Skor ini mencerminkan minat yang besar terhadap kegiatan yang bersifat praktis, berorientasi pada objek nyata, serta hal-hal yang berkaitan dengan kerja mekanis, teknis, atau perancangan fisik."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "TEKNIK INFORMATIKA/TEKNIK ELEKTRO/ILMU KOMPUTER/TEKNIK AUTOMASI",
+            "field": "Saintek",
+            "reason": "Rekomendasi ini sangat sesuai dengan skor Realistic (5) dan Kinestetik (23) yang kamu miliki. Jurusan ini membutuhkan pemahaman fisik dan kemampuan manipulasi dalam perakitan, pengujian, serta pengoperasian sistem otomatis atau robot.",
+            "related_dimensions": [
+              "R",
+              "KIN"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "DESAIN INTERIOR/ARSITEKTUR",
+            "field": "Saintek",
+            "reason": "Kombinasi skor Realistic yang tinggi serta bakat Kinestetik yang menonjol sangat mendukung perancangan ruang dan struktur. Bidang ini memerlukan keterlibatan praktis dalam pembangunan, pemilihan material, serta pengawasan di lapangan.",
+            "related_dimensions": [
+              "R",
+              "KIN"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "TEKNIK MESIN/TEKNIK INDUSTRI",
+            "field": "Saintek",
+            "reason": "Pilihan ini selaras dengan minat Realistic dan bakat Kinestetik kamu yang kuat dalam pengoperasian alat. Pekerjaan di bidang ini banyak melibatkan praktik langsung di laboratorium, bengkel, serta perancangan sistem mekanis.",
+            "related_dimensions": [
+              "R",
+              "KIN"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "gemini-gemini-3.5-flash-lite",
+          "model": "gemini-3.5-flash-lite",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:45:38Z",
+          "latency_ms": 3770
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 3770,
+          "tok_in": 1738,
+          "tok_out": 569
+        }
+      ],
+      "config": "gemini-gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "case": "04",
+      "deskripsi": "tunggal R x KIN",
+      "harapan": "ok"
+    },
+    {
+      "http": 200,
+      "wall_ms": 2144,
+      "llm_calls": 1,
+      "latency_ms": 2144,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1727,
+      "tok_out": 473,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000005",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Halo! Berdasarkan hasil Tes Minat Bakat Sanedu, kamu menunjukkan profil yang sangat menarik dengan kecenderungan dominan pada aspek Enterprising (skor 6 dari 6) dan Verbal (skor 19 dari 25). Sebagai siswa SMA Jurusan IPS, kombinasi minat dan bakat ini menunjukkan potensi yang kuat dalam hal kepemimpinan, persuasi, serta kemampuan mengolah kata dan bahasa dengan sangat baik. Mari kita lihat penjabaran lebih detail mengenai dimensi dominanmu dan pilihan jurusan yang selaras.",
+          "dominant_dimensions": [
+            "E",
+            "VER"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "E",
+              "note": "Kamu memperoleh skor Enterprising sebesar 6 dari 6. Skor ini menunjukkan minat yang sangat tinggi terhadap aktivitas kepemimpinan, pengelolaan proyek, negosiasi, dan keberanian dalam mempengaruhi orang lain."
+            },
+            {
+              "dimension_code": "VER",
+              "note": "Kamu memperoleh skor Verbal sebesar 19 dari 25. Skor ini merefleksikan bakat yang menonjol dalam kemampuan berbahasa, baik secara lisan maupun tulisan, serta pemahaman komunikasi yang efektif."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "ILMU KOMUNIKASI",
+            "field": "Soshum",
+            "reason": "Jurusan ini sangat selaras dengan skor Enterprising dan bakat Verbal yang tinggi. Kamu dapat memanfaatkan kemampuan komunikasi dan persuasi yang kuat untuk menyampaikan pesan serta membangun hubungan secara efektif.",
+            "related_dimensions": [
+              "E",
+              "VER"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "HUKUM",
+            "field": "Soshum",
+            "reason": "Didukung oleh skor Enterprising yang maksimal dan bakat Verbal yang menonjol, jurusan ini cocok untuk mengembangkan kemampuan negosiasi serta menyusun argumen yang kuat secara lisan maupun tulisan.",
+            "related_dimensions": [
+              "E",
+              "VER"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "ADMINISTRASI BISNIS/MANAJEMEN",
+            "field": "Soshum",
+            "reason": "Kombinasi skor Enterprising yang tinggi dan bakat Verbal yang baik sangat mendukung aktivitas memimpin organisasi, memotivasi tim, serta bernegosiasi dengan mitra bisnis secara persuasif.",
+            "related_dimensions": [
+              "E",
+              "VER"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "gemini-gemini-3.5-flash-lite",
+          "model": "gemini-3.5-flash-lite",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:45:47Z",
+          "latency_ms": 2144
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 2143,
+          "tok_in": 1727,
+          "tok_out": 473
+        }
+      ],
+      "config": "gemini-gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "case": "05",
+      "deskripsi": "tunggal E x VER",
+      "harapan": "ok"
+    },
+    {
+      "http": 200,
+      "wall_ms": 3946,
+      "llm_calls": 1,
+      "latency_ms": 3946,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1717,
+      "tok_out": 540,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000006",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Halo! Berdasarkan hasil tes Minat Bakat V1, kamu menunjukkan profil yang sangat unik dengan keunggulan yang menonjol pada dimensi bakat Intrapersonal (skor 20 dari 25) serta minat Conventional (skor 4 dari 6). Tingginya skor Intrapersonal mencerminkan kemampuan refleksi diri, pemahaman emosi yang mendalam, serta integritas pribadi yang baik. Sementara itu, minat Conventional menunjukkan kecenderunganmu terhadap keteraturan, pengelolaan data yang terstruktur, dan ketelitian. Kombinasi yang harmonis ini menjadi fondasi yang kuat untuk bidang studi yang membutuhkan kemandirian, fokus tinggi, serta kepatuhan pada standar dan aturan yang jelas.",
+          "dominant_dimensions": [
+            "INTRA",
+            "C"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "INTRA",
+              "note": "Skor kamu adalah 20 dari 25. Angka ini menunjukkan bakat Intrapersonal yang sangat kuat, mencerminkan kemampuan refleksi diri yang mendalam, pemahaman akan motivasi pribadi, serta integritas yang tinggi dalam bekerja secara mandiri."
+            },
+            {
+              "dimension_code": "C",
+              "note": "Skor kamu adalah 4 dari 6. Ini menempatkan Conventional sebagai minat teratasmu, yang menunjukkan ketertarikan serta kenyamanan dalam mengelola data, menjaga keteraturan, dan bekerja dengan prosedur yang terstruktur."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "AKUNTANSI",
+            "field": "Soshum",
+            "reason": "Jurusan ini sangat sesuai karena memadukan minat Conventional dalam mengelola data keuangan yang terstruktur dengan bakat Intrapersonal yang menuntut integritas pribadi, objektivitas, serta kepatuhan terhadap standar etika dan hukum.",
+            "related_dimensions": [
+              "C",
+              "INTRA"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "ILMU PERPUSTAKAAN & INFORMASI",
+            "field": "Soshum",
+            "reason": "Kombinasi minat Conventional dan bakat Intrapersonal mendukung kemampuanmu dalam mengatur serta melestarikan koleksi secara teliti dan mandiri, membutuhkan fokus internal serta dedikasi tinggi.",
+            "related_dimensions": [
+              "C",
+              "INTRA"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "HUKUM",
+            "field": "Soshum",
+            "reason": "Jurusan ini relevan karena membutuhkan minat Conventional untuk menganalisis sistem yang kompleks dengan konsistensi, serta bakat Intrapersonal untuk perenungan mendalam mengenai prinsip keadilan dan integritas pribadi.",
+            "related_dimensions": [
+              "C",
+              "INTRA"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "gemini-gemini-3.5-flash-lite",
+          "model": "gemini-3.5-flash-lite",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:45:58Z",
+          "latency_ms": 3946
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 3945,
+          "tok_in": 1717,
+          "tok_out": 540
+        }
+      ],
+      "config": "gemini-gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "case": "06",
+      "deskripsi": "tunggal C x INTRA",
+      "harapan": "ok"
+    },
+    {
+      "http": 200,
+      "wall_ms": 3059,
+      "llm_calls": 1,
+      "latency_ms": 3059,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1752,
+      "tok_out": 669,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000007",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Halo! Berdasarkan hasil Tes Minat Bakat V1, kamu menunjukkan profil yang sangat menonjol pada aspek penalaran ilmiah dan analitis. Minat utamamu berada pada kategori Investigative (skor 5 dari 6), yang menunjukkan kesukaan yang besar dalam melakukan penyelidikan, analisis, dan pemecahan masalah secara mendalam. Dari sisi bakat, kamu memiliki keunggulan yang seimbang pada dimensi Logic Math (skor 21 dari 25) dan Spasial (skor 21 dari 25). Kombinasi ini sangat mendukung bidang-bidang yang membutuhkan kemampuan berpikir logis, matematis, serta visualisasi ruang yang kuat. Sebagai siswa SMA jalur IPA, profil ini menjadi fondasi yang sangat baik untuk mengeksplorasi rumpun ilmu sains dan teknik.",
+          "dominant_dimensions": [
+            "LOG",
+            "SPA",
+            "I"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "LOG",
+              "note": "Skor kamu pada dimensi Logic Math adalah 21 dari 25. Angka ini menunjukkan kemampuan yang sangat baik dalam menggunakan penalaran logis, berpikir abstrak, dan memecahkan masalah kompleks yang melibatkan angka serta pola."
+            },
+            {
+              "dimension_code": "SPA",
+              "note": "Skor kamu pada dimensi Spasial adalah 21 dari 25. Ini menandakan kemampuan yang kuat dalam memvisualisasikan objek, memahami hubungan keruangan, serta menginterpretasikan data visual atau geometris dengan baik."
+            },
+            {
+              "dimension_code": "I",
+              "note": "Skor kamu pada dimensi Investigative adalah 5 dari 6. Ini mencerminkan minat yang tinggi terhadap kegiatan penyelidikan, rasa ingin tahu yang besar terhadap fenomena ilmiah, serta ketertarikan pada proses analisis mendalam."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "MATEMATIKA",
+            "field": "Saintek",
+            "reason": "Jurusan ini sangat sesuai karena didukung oleh skor tinggi pada dimensi Investigative (skor 5) dan Logic Math (skor 21). Kamu dapat mengembangkan minat penyelidikan dan kemampuan penalaran logismu secara optimal dalam memecahkan masalah matematis yang kompleks.",
+            "related_dimensions": [
+              "I",
+              "LOG"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "TEKNIL GEODESI/TEKNIK GEOMATIKA",
+            "field": "Saintek",
+            "reason": "Rekomendasi ini didasarkan pada kombinasi kuat antara dimensi Investigative (skor 5) dan Spasial (skor 21). Kemampuan visualisasi ruang dan ketertarikan pada analisis data geografis akan membantumu memahami pemetaan serta pengolahan data spasial dengan baik.",
+            "related_dimensions": [
+              "I",
+              "SPA"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "FISIKA/TEKNIK FISIKA",
+            "field": "Saintek",
+            "reason": "Jurusan ini cocok dengan profilmu yang memiliki skor Investigative (skor 5) dan Logic Math (skor 21) yang tinggi. Minatmu dalam menyelidiki fenomena alam sangat sejalan dengan kebutuhan analisis kuantitatif dan model matematis dalam bidang fisika.",
+            "related_dimensions": [
+              "I",
+              "LOG"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "gemini-gemini-3.5-flash-lite",
+          "model": "gemini-3.5-flash-lite",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:46:08Z",
+          "latency_ms": 3059
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 3059,
+          "tok_in": 1752,
+          "tok_out": 669
+        }
+      ],
+      "config": "gemini-gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "case": "07",
+      "deskripsi": "seri bakat LOG=SPA",
+      "harapan": "ok"
+    },
+    {
+      "http": 200,
+      "wall_ms": 3294,
+      "llm_calls": 1,
+      "latency_ms": 3294,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1748,
+      "tok_out": 603,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000008",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Halo! Berdasarkan hasil tes minat bakat yang telah kamu jalani, terlihat bahwa kamu memiliki potensi yang sangat menonjol pada aspek sosial dan kemampuan berinteraksi dengan orang lain. Minat utamamu berada pada kategori Social dan Enterprising, yang menunjukkan kenyamananmu dalam berhubungan, membantu, serta memimpin kelompok. Sementara itu, bakatmu sangat kuat pada dimensi Interpersonal. Kombinasi ini memberikan gambaran bahwa kamu adalah seseorang yang ramah, komunikatif, dan peka terhadap kebutuhan orang lain, sangat cocok dengan bidang-bidang yang melibatkan banyak interaksi manusia.",
+          "dominant_dimensions": [
+            "INTER",
+            "S",
+            "E"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "INTER",
+              "note": "Skor kamu pada dimensi Interpersonal adalah 22 dari 25. Angka ini menunjukkan bakat yang sangat kuat dalam memahami, mendengarkan, serta berkomunikasi secara empatik dengan orang lain."
+            },
+            {
+              "dimension_code": "S",
+              "note": "Skor kamu pada dimensi Social adalah 5 dari 6. Ini menunjukkan minat yang tinggi untuk berinteraksi, membantu, dan mendukung perkembangan orang lain."
+            },
+            {
+              "dimension_code": "E",
+              "note": "Skor kamu pada dimensi Enterprising adalah 5 dari 6. Skor ini mencerminkan minat yang baik dalam memimpin, mengorganisasi, dan mengarahkan suatu kelompok atau usaha."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "BIMBINGAN KONSELING",
+            "field": "Soshum",
+            "reason": "Jurusan ini sangat selaras dengan skor tinggi kamu pada minat Social (5/6) dan bakat Interpersonal (22/25). Kemampuanmu dalam mendengarkan, membangun kepercayaan, dan berkomunikasi secara empatik akan menjadi modal utama untuk membantu individu maupun kelompok dalam menghadapi berbagai masalah.",
+            "related_dimensions": [
+              "S",
+              "INTER"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "ADMINISTRASI BISNIS/MANAJEMEN",
+            "field": "Soshum",
+            "reason": "Pilihan ini didasarkan pada minat Enterprising (5/6) dan bakat Interpersonal (22/25) yang kamu miliki. Bakat komunikasimu yang kuat sangat krusial dalam memimpin organisasi, memotivasi tim, serta bernegosiasi dengan berbagai pihak untuk mencapai tujuan bersama.",
+            "related_dimensions": [
+              "E",
+              "INTER"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "PSIKOLOGI",
+            "field": "Soshum",
+            "reason": "Kombinasi antara minat Social (5/6) dan bakat Interpersonal (22/25) membuat bidang ini sangat cocok untukmu. Bakatmu dalam membangun hubungan yang baik akan sangat membantu saat melakukan interaksi, wawancara, maupun memahami proses mental dan perilaku manusia.",
+            "related_dimensions": [
+              "S",
+              "INTER"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "gemini-gemini-3.5-flash-lite",
+          "model": "gemini-3.5-flash-lite",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:46:19Z",
+          "latency_ms": 3294
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 3294,
+          "tok_in": 1748,
+          "tok_out": 603
+        }
+      ],
+      "config": "gemini-gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "case": "08",
+      "deskripsi": "seri minat S=E",
+      "harapan": "ok"
+    },
+    {
+      "http": 200,
+      "wall_ms": 4686,
+      "llm_calls": 1,
+      "latency_ms": 4686,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1752,
+      "tok_out": 562,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000009",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Halo! Berdasarkan hasil Tes Minat Bakat V1, kamu menunjukkan profil yang menarik dengan minat teratas pada area Realistic dan Investigative, serta kecerdasan atau bakat dominan pada aspek Eksistensial dan Naturalistik. Sebagai siswa SMA Jurusan IPA, kombinasi potensi ini memberikan landasan yang baik untuk mengeksplorasi berbagai bidang studi lanjutan yang selaras dengan kemampuan analisismu terhadap alam dan makna kehidupan.",
+          "dominant_dimensions": [
+            "EKS",
+            "NAT",
+            "R"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "EKS",
+              "note": "Kamu memperoleh skor 20 dari 25 pada dimensi Eksistensial. Skor ini menunjukkan bakat yang kuat dalam memahami hakikat keberadaan, realitas, dan konsep-konsep mendalam terkait kehidupan."
+            },
+            {
+              "dimension_code": "NAT",
+              "note": "Pada dimensi Naturalistik, kamu mendapatkan skor 20 dari 25. Ini mencerminkan kecerdasan dan ketertarikan yang tinggi terhadap alam, lingkungan, serta organisme hidup di sekitarnya."
+            },
+            {
+              "dimension_code": "R",
+              "note": "Skor untuk dimensi Realistic adalah 4 dari 6. Angka ini menandakan kenyamananmu dalam melakukan kegiatan yang bersifat praktis, nyata, dan aplikatif."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "FILSAFAT",
+            "field": "Soshum",
+            "reason": "Jurusan ini sangat sesuai karena didukung oleh skor dimensi Eksistensial (20/25) dan Realistic (4/6) yang kamu miliki. Sesuai Ensiklopedia Sanedu, bidang ini cocok untuk menggali dasar pengetahuan dan memahami realitas melalui pendekatan yang terstruktur.",
+            "related_dimensions": [
+              "R",
+              "EKS"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "KEHUTANAN",
+            "field": "Saintek",
+            "reason": "Rekomendasi ini didasarkan pada skor tinggi pada dimensi Naturalistik (20/25) dan Realistic (4/6). Sesuai Ensiklopedia Sanedu, bidang ini melibatkan kegiatan pengelolaan sumber daya secara berkelanjutan serta studi tentang ekosistem.",
+            "related_dimensions": [
+              "R",
+              "NAT"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "ILMU AGAMA",
+            "field": "Soshum",
+            "reason": "Pilihan ini selaras dengan skor dimensi Eksistensial (20/25) dan Investigative (4/6). Sesuai Ensiklopedia Sanedu, jurusan ini mempelajari sistem kepercayaan dan teks suci dengan pendekatan kritis dan analitis.",
+            "related_dimensions": [
+              "I",
+              "EKS"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "gemini-gemini-3.5-flash-lite",
+          "model": "gemini-3.5-flash-lite",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:46:30Z",
+          "latency_ms": 4686
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 4685,
+          "tok_in": 1752,
+          "tok_out": 562
+        }
+      ],
+      "config": "gemini-gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "case": "09",
+      "deskripsi": "seri ganda 2x2",
+      "harapan": "ok"
+    },
+    {
+      "http": 200,
+      "wall_ms": 2336,
+      "llm_calls": 1,
+      "latency_ms": 2336,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1728,
+      "tok_out": 579,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000010",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Halo! Berdasarkan hasil Tes Minat Bakat, kamu menunjukkan minat yang menonjol pada kategori Enterprising (skor 6 dari 6), yang menandakan ketertarikan kuat dalam memimpin, mengelola, dan berorganisasi. Selain itu, kamu memiliki bakat yang sangat baik pada dimensi Kinestetik (skor 18), Interpersonal (skor 18), dan Intrapersonal (skor 18). Kombinasi ini memperlihatkan kemampuan yang seimbang antara pengelolaan diri yang baik, pemahaman terhadap orang lain, serta kenyamanan dalam aktivitas yang melibatkan fisik maupun kepemimpinan.",
+          "dominant_dimensions": [
+            "E",
+            "KIN",
+            "INTER"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "E",
+              "note": "Skor Enterprising kamu adalah 6 dari 6. Ini menunjukkan minat yang sangat tinggi dalam mengambil peran kepemimpinan, mengarahkan orang lain, dan mengelola organisasi atau kegiatan."
+            },
+            {
+              "dimension_code": "KIN",
+              "note": "Skor Kinestetik kamu adalah 18 dari 25. Ini merefleksikan bakat yang baik dalam aktivitas fisik dan koordinasi tubuh, yang sangat mendukung bidang yang melibatkan gerakan atau kebugaran."
+            },
+            {
+              "dimension_code": "INTER",
+              "note": "Skor Interpersonal kamu adalah 18 dari 25. Ini menunjukkan kemampuan yang matang dalam berinteraksi, memahami, dan memotivasi orang lain secara efektif."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "PENDIDIKAN JASMANI/REKAYASA KEOLAHRAGAAN",
+            "field": "Campuran",
+            "reason": "Jurusan ini sesuai karena memadukan bakat Kinestetik (skor 18) untuk kegiatan fisik dengan minat Enterprising (skor 6) dalam memimpin, memotivasi, dan mengarahkan tim atau individu.",
+            "related_dimensions": [
+              "E",
+              "KIN"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "ADMINISTRASI BISNIS/MANAJEMEN",
+            "field": "Soshum",
+            "reason": "Rekomendasi ini cocok berdasarkan minat Enterprising (skor 6) dalam mengelola organisasi serta dukungan bakat Interpersonal (skor 18) yang krusial untuk bernegosiasi dan membangun tim yang efektif.",
+            "related_dimensions": [
+              "E",
+              "INTER"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "ADMINISTRASI BISNIS",
+            "field": "Soshum",
+            "reason": "Bidang ini sejalan dengan minat Enterprising (skor 6) dalam memimpin organisasi dan didukung oleh bakat Intrapersonal (skor 18) untuk refleksi diri serta pengambilan keputusan strategis yang berintegritas.",
+            "related_dimensions": [
+              "E",
+              "INTRA"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "gemini-gemini-3.5-flash-lite",
+          "model": "gemini-3.5-flash-lite",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:46:40Z",
+          "latency_ms": 2336
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 2335,
+          "tok_in": 1728,
+          "tok_out": 579
+        }
+      ],
+      "config": "gemini-gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "case": "10",
+      "deskripsi": "seri 3 bakat",
+      "harapan": "ok"
+    },
+    {
+      "http": 422,
+      "wall_ms": 0,
+      "llm_calls": 0,
+      "latency_ms": null,
+      "error_code": "NO_MAPPING",
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": null,
+      "tok_out": null,
+      "reason_dim": null,
+      "notes_score": null,
+      "kata_terlarang": null,
+      "body": {
+        "error": {
+          "code": "NO_MAPPING",
+          "message": "Kombinasi minat-bakat teratas belum punya data jurusan di Ensiklopedia.",
+          "retryable": false,
+          "request_id": null,
+          "details": {
+            "open_issues": [
+              "MUS"
+            ],
+            "reason": "belum_ada_bab",
+            "available": 0
+          }
+        }
+      },
+      "calls": [],
+      "config": "gemini-gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "case": "11",
+      "deskripsi": "hanya Musical",
+      "harapan": "no_mapping"
+    },
+    {
+      "http": 200,
+      "wall_ms": 4137,
+      "llm_calls": 1,
+      "latency_ms": 4137,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1739,
+      "tok_out": 583,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000012",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Halo! Berdasarkan hasil Tes Minat Bakat, kamu menunjukkan profil yang sangat menarik dan khas untuk siswa jalur Bahasa di MA. Bakat terbesarmu menonjol pada dimensi Musical (MUS) dan Verbal (VER) dengan skor tinggi 22 dari 25, serta minat yang sangat kuat pada dimensi Social (S) dengan skor 5 dari 6. Kombinasi ini memperlihatkan bahwa kamu memiliki potensi luar biasa dalam hal komunikasi, kepekaan sosial, serta penguasaan bahasa yang mendalam. Mari kita lihat penjabaran dimensi dan rekomendasi jurusan yang cocok untukmu!",
+          "dominant_dimensions": [
+            "MUS",
+            "VER",
+            "S"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "MUS",
+              "note": "Skor kamu adalah 22 dari 25. Angka ini menunjukkan bakat yang sangat menonjol pada dimensi Musical, yang mendukung kepekaanmu terhadap nada, ritme, dan pola suara."
+            },
+            {
+              "dimension_code": "VER",
+              "note": "Skor kamu adalah 22 dari 25. Ini menandakan kemampuan Verbal yang sangat kuat, sangat mendukung aktivitas yang melibatkan penguasaan kata, bahasa, dan komunikasi efektif."
+            },
+            {
+              "dimension_code": "S",
+              "note": "Skor kamu adalah 5 dari 6. Ini menunjukkan minat Social yang sangat tinggi, mencerminkan ketertarikan besar untuk berinteraksi, membantu, dan bekerja sama dengan orang lain."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "BIMBINGAN KONSELING",
+            "field": "Soshum",
+            "reason": "Jurusan ini sangat sesuai karena didukung oleh minat Social (S) yang tinggi untuk memberikan dukungan emosional, sosial, dan akademik. Selain itu, kemampuan Verbal (VER) yang kuat dengan skor 22 sangat diandalkan untuk mendengarkan secara aktif dan berkomunikasi secara empatik.",
+            "related_dimensions": [
+              "S",
+              "VER"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "PENDIDIKAN GURU SEKOLAH DASAR/PAUD/TK",
+            "field": "Soshum",
+            "reason": "Rekomendasi ini cocok berdasarkan minat Social (S) yang menonjol untuk mendidik anak-anak serta dukungan kemampuan Verbal (VER) dengan skor 22 yang sangat luar biasa untuk menjelaskan konsep, bercerita, dan berkomunikasi.",
+            "related_dimensions": [
+              "S",
+              "VER"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "ILMU KOMUNIKASI",
+            "field": "Soshum",
+            "reason": "Pilihan ini selaras dengan minat Social (S) yang tinggi untuk mempelajari interaksi manusia serta keterampilan Verbal (VER) dengan skor 22 yang kuat untuk berbicara, menulis, dan bernegosiasi secara efektif.",
+            "related_dimensions": [
+              "S",
+              "VER"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "gemini-gemini-3.5-flash-lite",
+          "model": "gemini-3.5-flash-lite",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:46:58Z",
+          "latency_ms": 4137
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 4136,
+          "tok_in": 1739,
+          "tok_out": 583
+        }
+      ],
+      "config": "gemini-gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "case": "12",
+      "deskripsi": "Musical seri Verbal",
+      "harapan": "ok"
+    },
+    {
+      "http": 200,
+      "wall_ms": 3221,
+      "llm_calls": 1,
+      "latency_ms": 3221,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1833,
+      "tok_out": 539,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000013",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Halo! Berdasarkan hasil Tes Minat Bakat V1, kamu menunjukkan profil yang sangat unik dengan skor yang merata pada berbagai dimensi minat dan bakat. Skor kamu mencakup dimensi Kinestetik, Eksistensial, Interpersonal, Intrapersonal, Logic Math, Musical, Naturalistik, Verbal, dan Spasial yang berada di angka 12, serta dimensi Realistic, Investigative, Artistic, Social, Enterprising, and Conventional di angka 2. Hal ini menunjukkan potensi yang luas untuk dikembangkan dalam berbagai bidang studi.",
+          "dominant_dimensions": [
+            "KIN",
+            "EKS",
+            "INTER"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "KIN",
+              "note": "Kamu memperoleh skor 12 dari 25 pada dimensi Kinestetik. Skor ini menunjukkan potensi dalam hal koordinasi fisik dan keterampilan motorik yang dapat mendukung aktivitas praktis."
+            },
+            {
+              "dimension_code": "EKS",
+              "note": "Kamu memperoleh skor 12 dari 25 pada dimensi Eksistensial. Skor ini mencerminkan ketertarikan dalam merenungkan makna kehidupan, konsep abstrak, dan pemahaman mendalam tentang realitas."
+            },
+            {
+              "dimension_code": "INTER",
+              "note": "Kamu memperoleh skor 12 dari 25 pada dimensi Interpersonal. Skor ini menandakan kemampuan yang baik dalam berinteraksi, memahami, dan bekerja sama dengan orang lain."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "TEKNIK INFORMATIKA/TEKNIK ELEKTRO/ILMU KOMPUTER/TEKNIK AUTOMASI",
+            "field": "Saintek",
+            "reason": "Rekomendasi ini didasarkan pada kombinasi dimensi Realistic dan Kinestetik. Jurusan ini cocok bagi kamu yang memiliki ketertarikan pada perancangan sistem dan membutuhkan kemampuan manipulasi fisik dalam perakitan serta pengujian.",
+            "related_dimensions": [
+              "R",
+              "KIN"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "FILSAFAT",
+            "field": "Soshum",
+            "reason": "Rekomendasi ini didasarkan pada kombinasi dimensi Realistic dan Eksistensial. Jurusan ini sesuai untuk menggali dasar pengetahuan dan memahami realitas melalui pendekatan yang terstruktur.",
+            "related_dimensions": [
+              "R",
+              "EKS"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "MANAJEMEN REKAYASA KONSTRUKSI/TEKNIK SIPIL",
+            "field": "Saintek",
+            "reason": "Rekomendasi ini didasarkan pada kombinasi dimensi Realistic dan Interpersonal. Jurusan ini sangat membutuhkan kemampuan mengelola proyek fisik sekaligus berinteraksi dengan berbagai pihak agar berjalan lancar.",
+            "related_dimensions": [
+              "R",
+              "INTER"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "gemini-gemini-3.5-flash-lite",
+          "model": "gemini-3.5-flash-lite",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:47:08Z",
+          "latency_ms": 3221
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 3219,
+          "tok_in": 1833,
+          "tok_out": 539
+        }
+      ],
+      "config": "gemini-gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "case": "13",
+      "deskripsi": "semua skor sama",
+      "harapan": "ok"
+    },
+    {
+      "http": 200,
+      "wall_ms": 1775,
+      "llm_calls": 1,
+      "latency_ms": 1775,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1455,
+      "tok_out": 358,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000014",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Halo! Berdasarkan hasil Tes Minat Bakat, kamu menunjukkan profil yang sangat menarik dengan kecenderungan kuat pada dimensi Conventional dalam hal minat serta Logic Math (Matematika Logic) dalam hal bakat. Skor tertinggi kamu tercatat pada dimensi Logic Math dengan 22 dari 25 dan Conventional dengan 5 dari 6. Kombinasi ini memperlihatkan potensi yang baik untuk bidang-bidang yang membutuhkan ketelitian, keteraturan, serta kemampuan berpikir logis dan sistematis dalam mengolah data maupun informasi.",
+          "dominant_dimensions": [
+            "LOG",
+            "C"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "LOG",
+              "note": "Kamu memperoleh skor Logic Math yang sangat tinggi, yaitu 22 dari 25. Ini menunjukkan kemampuan yang baik dalam penalaran logis, pemecahan masalah, dan pemikiran sistematis yang sangat mendukung aktivitas analitis."
+            },
+            {
+              "dimension_code": "C",
+              "note": "Pada dimensi Conventional, kamu mendapatkan skor 5 dari 6. Angka ini mencerminkan minat yang tinggi terhadap keteraturan, detail, pengelolaan data, serta kepatuhan pada prosedur yang terstruktur."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "AKUNTANSI",
+            "field": "Campuran",
+            "reason": "Jurusan Akuntansi sangat selaras dengan skor Conventional (5/6) dan Logic Math (22/25) yang kamu miliki. Kombinasi ini mendukung kemampuanmu dalam mengelola, mencatat, serta menganalisis transaksi keuangan secara akurat menggunakan prinsip matematika dan logika yang terstruktur.",
+            "related_dimensions": [
+              "C",
+              "LOG"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "gemini-gemini-3.5-flash-lite",
+          "model": "gemini-3.5-flash-lite",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:47:17Z",
+          "latency_ms": 1775
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 1774,
+          "tok_in": 1455,
+          "tok_out": 358
+        }
+      ],
+      "config": "gemini-gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "case": "14",
+      "deskripsi": "max_recommendations 1",
+      "harapan": "ok"
+    },
+    {
+      "http": 200,
+      "wall_ms": 3920,
+      "llm_calls": 1,
+      "latency_ms": 3920,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1974,
+      "tok_out": 767,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000015",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Halo! Berdasarkan hasil Tes Minat Bakat Sanedu, kamu memiliki profil yang sangat menarik dengan minat tertinggi pada area Realistic (skor 5) dan Artistic (skor 5), serta bakat dominan pada dimensi Spasial (skor 21). Kombinasi ini menunjukkan kecenderungan yang kuat terhadap hal-hal yang bersifat praktis, perancangan bentuk fisik, serta estetika visual. Kamu memiliki potensi yang baik dalam memvisualisasikan ide ke dalam bentuk ruang atau objek nyata. Mari kita eksplorasi pilihan jurusan yang selaras dengan potensi dirimu!",
+          "dominant_dimensions": [
+            "SPA",
+            "R",
+            "A"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "SPA",
+              "note": "Skor kamu pada dimensi Spasial adalah 21 dari 25. Ini menunjukkan bakat yang sangat menonjol dalam memvisualisasikan bentuk, ruang, dan struktur secara tiga dimensi, yang sangat mendukung bidang perancangan dan desain."
+            },
+            {
+              "dimension_code": "R",
+              "note": "Skor kamu pada dimensi Realistic adalah 5 dari 6. Menunjukkan minat yang kuat pada aktivitas praktis, penanganan objek nyata, serta hal-hal yang bersifat aplikatif dan struktural."
+            },
+            {
+              "dimension_code": "A",
+              "note": "Skor kamu pada dimensi Artistic adalah 5 dari 6. Menunjukkan ketertarikan yang tinggi terhadap ekspresi estetika, kreativitas, seni, dan penciptaan suasana atau bentuk yang bernilai seni."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "ARSITEKTUR",
+            "field": "Saintek",
+            "reason": "Jurusan ini sangat cocok dengan skor tinggi kamu pada dimensi Realistic (5) dan Spasial (21). Sesuai ensiklopedia, bidang ini melibatkan perancangan bangunan dan ruang fisik yang membutuhkan visualisasi bentuk serta pemahaman konstruksi nyata.",
+            "related_dimensions": [
+              "R",
+              "SPA"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "DESAIN INTERIOR",
+            "field": "Campuran",
+            "reason": "Pilihan ini selaras dengan skor Artistic (5) dan bakat Spasial (21) yang kamu miliki. Ensiklopedia mencatat bahwa jurusan ini berfokus menciptakan ruang dalam yang fungsional dan estetis dengan mempertimbangkan tata letak serta material.",
+            "related_dimensions": [
+              "A",
+              "SPA"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "TEKNIK SIPIL",
+            "field": "Saintek",
+            "reason": "Didukung oleh skor dimensi Realistic (5) dan Spasial (21). Berdasarkan ensiklopedia, jurusan ini membutuhkan kemampuan membaca gambar teknik dan memvisualisasikan struktur infrastruktur di ruang secara tepat.",
+            "related_dimensions": [
+              "R",
+              "SPA"
+            ]
+          },
+          {
+            "rank": 4,
+            "major": "SENI RUPA DAN DESIGN",
+            "field": "Soshum",
+            "reason": "Kombinasi ini didasarkan pada skor Artistic (5) dan Spasial (21). Ensiklopedia menjelaskan bahwa jurusan ini berfokus pada penciptaan karya seni dan benda kriya yang memerlukan pemahaman kuat tentang bentuk serta volume.",
+            "related_dimensions": [
+              "A",
+              "SPA"
+            ]
+          },
+          {
+            "rank": 5,
+            "major": "GEODESI & GEOMATIKA",
+            "field": "Saintek",
+            "reason": "Jurusan ini sesuai dengan dimensi Realistic (skor 5) dan Spasial (skor 21) yang kamu miliki. Berdasarkan ensiklopedia, kegiatan memetakan dan menganalisis data spasial bumi sangat bergantung pada kemampuan visualisasi permukaan dalam bentuk 2D dan 3D.",
+            "related_dimensions": [
+              "R",
+              "SPA"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "gemini-gemini-3.5-flash-lite",
+          "model": "gemini-3.5-flash-lite",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:47:28Z",
+          "latency_ms": 3920
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 3919,
+          "tok_in": 1974,
+          "tok_out": 767
+        }
+      ],
+      "config": "gemini-gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "case": "15",
+      "deskripsi": "max_recommendations 5, seri minat",
+      "harapan": "ok"
+    },
+    {
+      "http": 200,
+      "wall_ms": 1569,
+      "llm_calls": 1,
+      "latency_ms": 1569,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1678,
+      "tok_out": 449,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000001",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Siswa SMA jurusan IPA menunjukkan minat tertinggi pada bidang Investigative dan bakat kuat di Matematika Logic. Skor tertinggi pada dimensi Investigative (6/6) dan Logic Math (22/25) menandakan kemampuan analitis, pemecahan masalah, dan ketertarikan pada penelitian ilmiah. Dimensi lain berada pada level menengah, sehingga fokus utama adalah pada bidang yang menuntut penalaran logis dan eksplorasi konseptual.",
+          "dominant_dimensions": [
+            "I",
+            "LOG"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "I",
+              "note": "Skor 6 dari maksimal 6, menunjukkan kecenderungan kuat untuk menyelidiki, meneliti, dan memecahkan masalah secara sistematis."
+            },
+            {
+              "dimension_code": "LOG",
+              "note": "Skor 22 dari maksimal 25, menandakan kemampuan tinggi dalam berpikir logis, analitis, dan penggunaan matematika untuk menyelesaikan masalah."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "MATEMATIKA",
+            "field": "Saintek",
+            "reason": "Jurusan Matematika selaras dengan dimensi Investigative (I) dan Logic Math (LOG), memanfaatkan kemampuan analitis tinggi dan minat menyelidiki konsep abstrak.",
+            "related_dimensions": [
+              "I",
+              "LOG"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "FISIKA/TEKNIK FISIKA",
+            "field": "Saintek",
+            "reason": "Fisika/Teknik Fisika menggabungkan investigasi hukum alam (I) dengan pemodelan matematis (LOG), cocok dengan profil kuat pada kedua dimensi.",
+            "related_dimensions": [
+              "I",
+              "LOG"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "STATISTIKA/SAINS DATA",
+            "field": "Saintek",
+            "reason": "Statistika/Sains Data memerlukan analisis data numerik (LOG) dan penemuan pola melalui pendekatan investigatif (I), sesuai dengan kekuatan dimensi siswa.",
+            "related_dimensions": [
+              "I",
+              "LOG"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "groq-openai/gpt-oss-120b",
+          "model": "openai/gpt-oss-120b",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:47:29Z",
+          "latency_ms": 1569
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 1569,
+          "tok_in": 1678,
+          "tok_out": 449
+        }
+      ],
+      "config": "groq-openai/gpt-oss-120b",
+      "model": "openai/gpt-oss-120b",
+      "case": "01",
+      "deskripsi": "tunggal I x LOG",
+      "harapan": "ok"
+    },
+    {
+      "http": 200,
+      "wall_ms": 1795,
+      "llm_calls": 1,
+      "latency_ms": 1795,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1710,
+      "tok_out": 477,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000002",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Siswa SMA jurusan IPS menunjukkan minat tertinggi pada bidang Social dan bakat utama Interpersonal. Skor Interpersonal sangat tinggi (21/25) menandakan kemampuan kuat dalam berkomunikasi, empati, dan membangun hubungan. Skor Social (5/6) juga tinggi, menunjukkan kecenderungan membantu orang lain dan bekerja dalam konteks sosial. Kombinasi ini cocok untuk profesi yang berfokus pada konseling, psikologi, atau pendidikan.",
+          "dominant_dimensions": [
+            "INTER",
+            "S"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "INTER",
+              "note": "Skor Interpersonal 21 dari 25, menunjukkan kemampuan sangat kuat dalam berinteraksi, mendengarkan, dan membangun kepercayaan."
+            },
+            {
+              "dimension_code": "S",
+              "note": "Skor Social 5 dari 6, menandakan kecenderungan tinggi untuk membantu orang lain dan bekerja dalam lingkungan sosial."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "BIMBINGAN KONSELING",
+            "field": "Soshum",
+            "reason": "Jurusan Bimbingan Konseling selaras dengan kombinasi Social dan Interpersonal, memanfaatkan kemampuan empatik dan komunikasi tinggi siswa.",
+            "related_dimensions": [
+              "S",
+              "INTER"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "PSIKOLOGI",
+            "field": "Soshum",
+            "reason": "Psikologi membutuhkan pemahaman perilaku manusia (Social) serta bakat Interpersonal untuk terapi dan interaksi efektif.",
+            "related_dimensions": [
+              "S",
+              "INTER"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "SEMUA JURUSAN KEGURUAN",
+            "field": "Soshum",
+            "reason": "Keguruan melibatkan interaksi terus-menerus dengan siswa dan orang tua (Social) serta keterampilan Interpersonal untuk mengelola kelas dan memotivasi belajar.",
+            "related_dimensions": [
+              "S",
+              "INTER"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "groq-openai/gpt-oss-120b",
+          "model": "openai/gpt-oss-120b",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:47:56Z",
+          "latency_ms": 1795
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 1794,
+          "tok_in": 1710,
+          "tok_out": 477
+        }
+      ],
+      "config": "groq-openai/gpt-oss-120b",
+      "model": "openai/gpt-oss-120b",
+      "case": "02",
+      "deskripsi": "tunggal S x INTER",
+      "harapan": "ok"
+    },
+    {
+      "http": 200,
+      "wall_ms": 1731,
+      "llm_calls": 1,
+      "latency_ms": 1731,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1660,
+      "tok_out": 464,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000003",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Siswa menunjukkan minat tertinggi pada bidang Artistic dan bakat paling menonjol di dimensi Spasial. Semua dimensi lain berada pada level menengah, sementara dimensi Realistic, Investigative, Social, Enterprising, dan Conventional berada pada level rendah. Kombinasi kuat antara kreativitas estetika dan kemampuan visualisasi ruang membuatnya cocok untuk jurusan yang mengintegrasikan seni dan desain ruang.",
+          "dominant_dimensions": [
+            "A",
+            "SPA"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "A",
+              "note": "Skor Artistic 6/6, menunjukkan kemampuan kreatif dan estetika yang sangat tinggi."
+            },
+            {
+              "dimension_code": "SPA",
+              "note": "Skor Spasial 20/25, menandakan kemampuan visualisasi tiga dimensi dan pemahaman ruang yang kuat."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "ARSITEKTUR",
+            "field": "Campuran",
+            "reason": "Arsitektur memadukan kreativitas Artistic (skor 6) dengan visualisasi ruang Spasial (skor 20), sesuai dengan kombinasi dimensi utama siswa.",
+            "related_dimensions": [
+              "A",
+              "SPA"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "DESAIN INTERIOR",
+            "field": "Campuran",
+            "reason": "Desain Interior membutuhkan estetika Artistic serta penataan ruang Spasial, cocok dengan kekuatan dimensi A dan SPA siswa.",
+            "related_dimensions": [
+              "A",
+              "SPA"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "SENI RUPA DAN DESIGN",
+            "field": "Campuran",
+            "reason": "Seni Rupa dan Design mengandalkan kreativitas Artistic dan pemahaman bentuk serta volume Spasial, selaras dengan profil dimensi dominan siswa.",
+            "related_dimensions": [
+              "A",
+              "SPA"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "groq-openai/gpt-oss-120b",
+          "model": "openai/gpt-oss-120b",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:48:23Z",
+          "latency_ms": 1731
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 1730,
+          "tok_in": 1660,
+          "tok_out": 464
+        }
+      ],
+      "config": "groq-openai/gpt-oss-120b",
+      "model": "openai/gpt-oss-120b",
+      "case": "03",
+      "deskripsi": "tunggal A x SPA",
+      "harapan": "ok"
+    },
+    {
+      "http": 200,
+      "wall_ms": 1723,
+      "llm_calls": 1,
+      "latency_ms": 1723,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1705,
+      "tok_out": 519,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000004",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Siswa SMK jurusan Kejuruan menunjukkan dominasi pada dimensi Kinestetik (skor 23/25) dan Realistic (skor 5/6). Minat teratas Realistic dan bakat teratas Kinestetik menandakan kecenderungan kuat terhadap aktivitas fisik, manipulasi alat, serta pekerjaan yang melibatkan perancangan dan pembangunan. Kombinasi ini cocok untuk bidang yang memadukan teori teknik dengan praktik hands‑on.",
+          "dominant_dimensions": [
+            "KIN",
+            "R"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "KIN",
+              "note": "Skor 23/25 menunjukkan kemampuan kinestetik yang sangat tinggi, menandakan keahlian dalam koordinasi fisik dan manipulasi objek."
+            },
+            {
+              "dimension_code": "R",
+              "note": "Skor 5/6 mengindikasikan minat kuat pada aktivitas realistis, seperti bekerja dengan alat, mesin, dan material."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "TEKNIK INFORMATIKA/TEKNIK ELEKTRO/ILMU KOMPUTER/TEKNIK AUTOMASI",
+            "field": "Saintek",
+            "reason": "Jurusan Teknik Informatika/Elektro/Ilmu Komputer/Automasi mengintegrasikan kebutuhan fisik (kinestetik) dalam perakitan dan pengujian sistem otomatis serta pemahaman mekanik (realistic) yang selaras dengan skor tinggi KIN dan R.",
+            "related_dimensions": [
+              "R",
+              "KIN"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "DESAIN INTERIOR/ARSITEKTUR",
+            "field": "Saintek",
+            "reason": "Desain Interior/Arsitektur memerlukan kemampuan praktis dalam pembangunan dan instalasi (kinestetik) serta perancangan ruang yang bersifat realistis, cocok dengan profil KIN dan R siswa.",
+            "related_dimensions": [
+              "R",
+              "KIN"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "TEKNIK MESIN/TEKNIK INDUSTRI",
+            "field": "Saintek",
+            "reason": "Teknik Mesin/Industri menekankan pada perancangan, produksi, dan pengoperasian mesin (realistic) serta kerja laboratorium dan bengkel (kinestetik), sesuai dengan kombinasi dimensi dominan.",
+            "related_dimensions": [
+              "R",
+              "KIN"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "groq-openai/gpt-oss-120b",
+          "model": "openai/gpt-oss-120b",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:48:49Z",
+          "latency_ms": 1723
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 1722,
+          "tok_in": 1705,
+          "tok_out": 519
+        }
+      ],
+      "config": "groq-openai/gpt-oss-120b",
+      "model": "openai/gpt-oss-120b",
+      "case": "04",
+      "deskripsi": "tunggal R x KIN",
+      "harapan": "ok"
+    },
+    {
+      "http": 200,
+      "wall_ms": 1802,
+      "llm_calls": 1,
+      "latency_ms": 1802,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1693,
+      "tok_out": 420,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000005",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Siswa SMA IPS ini menunjukkan minat utama Enterprising (skor penuh 6) dan bakat utama Verbal (skor 19/25). Semua dimensi lain berada pada level menengah (12) atau rendah (2), sehingga profilnya sangat terfokus pada kemampuan memimpin, bernegosiasi, serta berkomunikasi secara efektif, baik lisan maupun tulisan.",
+          "dominant_dimensions": [
+            "E",
+            "VER"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "E",
+              "note": "Enterprising sangat tinggi dengan skor 6/6, menandakan kecenderungan kuat dalam kepemimpinan dan kewirausahaan."
+            },
+            {
+              "dimension_code": "VER",
+              "note": "Verbal sangat tinggi dengan skor 19/25, menunjukkan kemampuan bahasa yang sangat baik."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "ILMU KOMUNIKASI",
+            "field": "Campuran",
+            "reason": "Kombinasi Enterprising dan Verbal sangat relevan dengan jurusan Ilmu Komunikasi, yang menuntut kepemimpinan serta kemampuan komunikasi yang kuat.",
+            "related_dimensions": [
+              "E",
+              "VER"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "HUKUM",
+            "field": "Soshum",
+            "reason": "Enterprising dan Verbal mendukung studi Hukum, di mana persuasi, negosiasi, dan penyusunan argumen verbal menjadi inti profesi.",
+            "related_dimensions": [
+              "E",
+              "VER"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "ADMINISTRASI BISNIS/MANAJEMEN",
+            "field": "Campuran",
+            "reason": "Jurusan Administrasi Bisnis/Manaajemen memanfaatkan kemampuan Enterprising untuk mengelola organisasi serta Verbal untuk komunikasi persuasif dengan tim dan mitra.",
+            "related_dimensions": [
+              "E",
+              "VER"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "groq-openai/gpt-oss-120b",
+          "model": "openai/gpt-oss-120b",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:49:16Z",
+          "latency_ms": 1802
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 1802,
+          "tok_in": 1693,
+          "tok_out": 420
+        }
+      ],
+      "config": "groq-openai/gpt-oss-120b",
+      "model": "openai/gpt-oss-120b",
+      "case": "05",
+      "deskripsi": "tunggal E x VER",
+      "harapan": "ok"
+    },
+    {
+      "http": 200,
+      "wall_ms": 1800,
+      "llm_calls": 1,
+      "latency_ms": 1800,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1682,
+      "tok_out": 409,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000006",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Siswa menunjukkan bakat intrapersonal yang sangat tinggi (skor 20/25) serta minat pada bidang conventional (skor 4/6). Kombinasi ini menandakan kecenderungan kuat untuk bekerja secara terstruktur, teliti, dan mandiri, dengan fokus pada refleksi diri serta kepatuhan pada standar. Pilihan jurusan yang direkomendasikan mencerminkan kebutuhan akan kemampuan analitis, pengelolaan data, dan etika profesional.",
+          "dominant_dimensions": [
+            "INTRA",
+            "C"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "INTRA",
+              "note": "Skor intrapersonal 20, menunjukkan kemampuan refleksi diri, motivasi internal, dan kerja mandiri yang tinggi."
+            },
+            {
+              "dimension_code": "C",
+              "note": "Skor conventional 4, menandakan kecenderungan pada pekerjaan terstruktur, detail, dan pengelolaan data."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "AKUNTANSI",
+            "field": "Soshum",
+            "reason": "Akuntansi memanfaatkan kecenderungan conventional untuk mengelola data keuangan terstruktur serta bakat intrapersonal untuk memastikan integritas dan kepatuhan.",
+            "related_dimensions": [
+              "C",
+              "INTRA"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "ILMU PERPUSTAKAAN & INFORMASI",
+            "field": "Soshum",
+            "reason": "Ilmu Perpustakaan & Informasi cocok karena menuntut pengorganisasian koleksi secara sistematis (conventional) dan kerja mandiri yang teliti (intrapersonal).",
+            "related_dimensions": [
+              "C",
+              "INTRA"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "HUKUM",
+            "field": "Soshum",
+            "reason": "Hukum membutuhkan analisis sistem hukum yang terstruktur (conventional) serta refleksi etis dan pribadi yang mendalam (intrapersonal).",
+            "related_dimensions": [
+              "C",
+              "INTRA"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "groq-openai/gpt-oss-120b",
+          "model": "openai/gpt-oss-120b",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:49:43Z",
+          "latency_ms": 1800
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 1799,
+          "tok_in": 1682,
+          "tok_out": 409
+        }
+      ],
+      "config": "groq-openai/gpt-oss-120b",
+      "model": "openai/gpt-oss-120b",
+      "case": "06",
+      "deskripsi": "tunggal C x INTRA",
+      "harapan": "ok"
+    },
+    {
+      "http": 200,
+      "wall_ms": 1493,
+      "llm_calls": 1,
+      "latency_ms": 1493,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1709,
+      "tok_out": 494,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000007",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Siswa memiliki profil kuat pada dimensi Logika-Matematika (21) dan Spasial (21), serta minat Investigative (skor 5/6). Semua dimensi lainnya berada pada level menengah (12) atau rendah (2). Dengan latar belakang IPA, siswa cocok untuk bidang yang menuntut analisis logis, pemecahan masalah kompleks, dan visualisasi data.",
+          "dominant_dimensions": [
+            "LOG",
+            "SPA",
+            "I"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "LOG",
+              "note": "Skor 21/25 menunjukkan kemampuan logika dan matematika yang sangat tinggi."
+            },
+            {
+              "dimension_code": "SPA",
+              "note": "Skor 21/25 menandakan kekuatan visual-spasial yang kuat."
+            },
+            {
+              "dimension_code": "I",
+              "note": "Skor 5/6 mengindikasikan minat investigatif yang dominan."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "MATEMATIKA",
+            "field": "Saintek",
+            "reason": "Kombinasi dimensi I dan LOG (skor tinggi pada Logika-Matematika dan minat Investigative) sesuai dengan jurusan Matematika yang menekankan penyelidikan konsep abstrak dan pemecahan masalah kompleks.",
+            "related_dimensions": [
+              "I",
+              "LOG"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "TEKNIL GEODESI/TEKNIK GEOMATIKA",
+            "field": "Saintek",
+            "reason": "Dimensi I dan SPA (skor tinggi pada Spasial) cocok untuk Teknik Geodesi/Geomatika, yang memerlukan kemampuan visualisasi data geografis dan analisis investigatif.",
+            "related_dimensions": [
+              "I",
+              "SPA"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "FISIKA/TEKNIK FISIKA",
+            "field": "Saintek",
+            "reason": "Kombinasi I dan LOG kembali relevan untuk Fisika/Teknik Fisika, di mana penyelidikan hukum alam memerlukan model matematis dan analisis kuantitatif.",
+            "related_dimensions": [
+              "I",
+              "LOG"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "groq-openai/gpt-oss-120b",
+          "model": "openai/gpt-oss-120b",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:50:10Z",
+          "latency_ms": 1493
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 1492,
+          "tok_in": 1709,
+          "tok_out": 494
+        }
+      ],
+      "config": "groq-openai/gpt-oss-120b",
+      "model": "openai/gpt-oss-120b",
+      "case": "07",
+      "deskripsi": "seri bakat LOG=SPA",
+      "harapan": "ok"
+    },
+    {
+      "http": 200,
+      "wall_ms": 2345,
+      "llm_calls": 1,
+      "latency_ms": 2344,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1716,
+      "tok_out": 602,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000008",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Siswa SMA IPS ini menunjukkan profil minat‑bakat yang kuat pada dimensi Interpersonal (skor 22/25) serta minat Social dan Enterprising (skor 5/6 masing‑masing). Bakat Interpersonal menandakan kemampuan berkomunikasi, empati, dan membangun hubungan. Minat Social menekankan keinginan membantu orang lain, sedangkan Enterprising mengarah pada kepemimpinan dan inisiatif dalam konteks organisasi. Kombinasi ini cocok untuk jurusan yang menuntut interaksi manusia, baik dalam layanan konseling, manajemen, maupun psikologi.",
+          "dominant_dimensions": [
+            "INTER",
+            "S",
+            "E"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "INTER",
+              "note": "Skor Interpersonal 22/25, menandakan bakat tinggi dalam komunikasi dan hubungan interpersonal."
+            },
+            {
+              "dimension_code": "S",
+              "note": "Skor Social 5/6, menunjukkan minat kuat pada membantu orang lain dan kerja sosial."
+            },
+            {
+              "dimension_code": "E",
+              "note": "Skor Enterprising 5/6, mengindikasikan minat pada kepemimpinan, inisiatif, dan pengelolaan organisasi."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "BIMBINGAN KONSELING",
+            "field": "Soshum",
+            "reason": "Kombinasi tinggi antara dimensi Social dan Interpersonal (S & INTER) sangat relevan dengan jurusan Bimbingan Konseling, yang menekankan kemampuan mendengarkan, empati, dan membantu individu atau kelompok.",
+            "related_dimensions": [
+              "S",
+              "INTER"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "ADMINISTRASI BISNIS/MANAJEMEN",
+            "field": "Campuran",
+            "reason": "Dimensi Enterprising dan Interpersonal (E & INTER) mendukung peran dalam Administrasi Bisnis/Manajemen, di mana kepemimpinan, negosiasi, dan kerja tim menjadi kunci.",
+            "related_dimensions": [
+              "E",
+              "INTER"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "PSIKOLOGI",
+            "field": "Soshum",
+            "reason": "Kekuatan pada Social dan Interpersonal (S & INTER) cocok untuk Psikologi, yang memerlukan kemampuan memahami perilaku manusia serta membangun rapport dalam terapi dan penelitian.",
+            "related_dimensions": [
+              "S",
+              "INTER"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "groq-openai/gpt-oss-120b",
+          "model": "openai/gpt-oss-120b",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:50:37Z",
+          "latency_ms": 2344
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 2343,
+          "tok_in": 1716,
+          "tok_out": 602
+        }
+      ],
+      "config": "groq-openai/gpt-oss-120b",
+      "model": "openai/gpt-oss-120b",
+      "case": "08",
+      "deskripsi": "seri minat S=E",
+      "harapan": "ok"
+    },
+    {
+      "http": 200,
+      "wall_ms": 2383,
+      "llm_calls": 1,
+      "latency_ms": 2383,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1716,
+      "tok_out": 546,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000009",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Siswa SMA IPA ini menunjukkan minat kuat pada bidang Realistic dan Investigative, serta bakat tinggi dalam Eksistensial dan Naturalistik. Skor tertinggi pada dimensi Eksistensial (20) dan Naturalistik (20) menandakan kecenderungan berpikir filosofis, mencari makna hidup, dan memiliki kepedulian terhadap alam. Skor Realistic (4/6) menambah orientasi pada aktivitas praktis dan observasi. Kombinasi ini cocok untuk jurusan yang menggabungkan analisis konseptual dengan aplikasi nyata.",
+          "dominant_dimensions": [
+            "EKS",
+            "NAT",
+            "R"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "EKS",
+              "note": "Skor 20/25 pada dimensi Eksistensial, menandakan minat kuat pada pertanyaan filosofis dan makna hidup."
+            },
+            {
+              "dimension_code": "NAT",
+              "note": "Skor 20/25 pada dimensi Naturalistik, menunjukkan kepedulian tinggi terhadap lingkungan dan alam."
+            },
+            {
+              "dimension_code": "R",
+              "note": "Skor 4/6 pada dimensi Realistic, mengindikasikan preferensi pada aktivitas praktis dan observasi empiris."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "FILSAFAT",
+            "field": "Soshum",
+            "reason": "Jurusan Filosafat mengintegrasikan dimensi Realistic (R) dan Eksistensial (EKS), cocok dengan skor tinggi pada Eksistensial serta kemampuan praktis pada Realistic.",
+            "related_dimensions": [
+              "R",
+              "EKS"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "KEHUTANAN",
+            "field": "Saintek",
+            "reason": "Kehutanan memadukan dimensi Realistic (R) dan Naturalistik (NAT), selaras dengan skor tinggi pada Naturalistik dan orientasi praktis pada Realistic.",
+            "related_dimensions": [
+              "R",
+              "NAT"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "ILMU AGAMA",
+            "field": "Soshum",
+            "reason": "Ilmu Agama menggabungkan dimensi Investigative (I) dan Eksistensial (EKS), sesuai dengan minat investigatif serta bakat Eksistensial yang kuat.",
+            "related_dimensions": [
+              "I",
+              "EKS"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "groq-openai/gpt-oss-120b",
+          "model": "openai/gpt-oss-120b",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:51:04Z",
+          "latency_ms": 2383
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 2382,
+          "tok_in": 1716,
+          "tok_out": 546
+        }
+      ],
+      "config": "groq-openai/gpt-oss-120b",
+      "model": "openai/gpt-oss-120b",
+      "case": "09",
+      "deskripsi": "seri ganda 2x2",
+      "harapan": "ok"
+    },
+    {
+      "http": 200,
+      "wall_ms": 1668,
+      "llm_calls": 1,
+      "latency_ms": 1667,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1699,
+      "tok_out": 567,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000010",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Siswa memiliki minat utama Enterprising dan bakat dominan pada Kinestetik, Interpersonal, serta Intrapersonal dengan skor tinggi (18 masing‑masing). Skor Enterprising mencapai maksimum (6), menunjukkan kecenderungan memimpin, mengelola, dan memotivasi orang lain. Kombinasi bakat kinestetik dan interpersonal menonjolkan kemampuan fisik, kerja tim, serta pemahaman diri yang kuat, cocok untuk peran yang memadukan aktivitas praktis dan kepemimpinan.",
+          "dominant_dimensions": [
+            "E",
+            "KIN",
+            "INTER"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "E",
+              "note": "Enterprising: skor 6/6, menunjukkan kemampuan kuat dalam memimpin, mengelola, dan memotivasi orang lain."
+            },
+            {
+              "dimension_code": "KIN",
+              "note": "Kinestetik: skor 18/25, menandakan bakat tinggi dalam aktivitas fisik, koordinasi, dan kontrol tubuh."
+            },
+            {
+              "dimension_code": "INTER",
+              "note": "Interpersonal: skor 18/25, mencerminkan kemampuan berinteraksi, memotivasi, dan membangun hubungan sosial."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "PENDIDIKAN JASMANI/REKAYASA KEOLAHRAGAAN",
+            "field": "Soshum",
+            "reason": "Kombinasi Enterprising (memimpin) dan Kinestetik (aktivitas fisik) selaras dengan dimensi E dan KIN, cocok untuk peran pelatih atau manajer olahraga.",
+            "related_dimensions": [
+              "E",
+              "KIN"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "ADMINISTRASI BISNIS/MANAJEMEN",
+            "field": "Soshum",
+            "reason": "Enterprising dipadukan dengan Interpersonal mendukung kepemimpinan dan komunikasi efektif, sesuai dengan dimensi E dan INTER untuk manajemen bisnis.",
+            "related_dimensions": [
+              "E",
+              "INTER"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "ADMINISTRASI BISNIS",
+            "field": "Soshum",
+            "reason": "Enterprising bersama Intrapersonal menekankan kepemimpinan berbasis refleksi diri, relevan dengan dimensi E dan INTRA dalam administrasi bisnis.",
+            "related_dimensions": [
+              "E",
+              "INTRA"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "groq-openai/gpt-oss-120b",
+          "model": "openai/gpt-oss-120b",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:51:31Z",
+          "latency_ms": 1667
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 1667,
+          "tok_in": 1699,
+          "tok_out": 567
+        }
+      ],
+      "config": "groq-openai/gpt-oss-120b",
+      "model": "openai/gpt-oss-120b",
+      "case": "10",
+      "deskripsi": "seri 3 bakat",
+      "harapan": "ok"
+    },
+    {
+      "http": 422,
+      "wall_ms": 0,
+      "llm_calls": 0,
+      "latency_ms": null,
+      "error_code": "NO_MAPPING",
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": null,
+      "tok_out": null,
+      "reason_dim": null,
+      "notes_score": null,
+      "kata_terlarang": null,
+      "body": {
+        "error": {
+          "code": "NO_MAPPING",
+          "message": "Kombinasi minat-bakat teratas belum punya data jurusan di Ensiklopedia.",
+          "retryable": false,
+          "request_id": null,
+          "details": {
+            "open_issues": [
+              "MUS"
+            ],
+            "reason": "belum_ada_bab",
+            "available": 0
+          }
+        }
+      },
+      "calls": [],
+      "config": "groq-openai/gpt-oss-120b",
+      "model": "openai/gpt-oss-120b",
+      "case": "11",
+      "deskripsi": "hanya Musical",
+      "harapan": "no_mapping"
+    },
+    {
+      "http": 200,
+      "wall_ms": 1530,
+      "llm_calls": 1,
+      "latency_ms": 1530,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1715,
+      "tok_out": 506,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000012",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Siswa memiliki bakat dominan pada Musical (22) dan Verbal (22) serta minat kuat pada bidang Social (skor 5/6). Semua dimensi lain berada pada level menengah (12/25) dan Realistic, Investigative, Artistic, Enterprising, Conventional rendah. Kombinasi Musical‑Verbal‑Social menunjukkan kemampuan berkomunikasi secara kreatif, empatik, dan ekspresif, cocok untuk peran yang melibatkan interaksi manusia dan penyampaian ide.",
+          "dominant_dimensions": [
+            "MUS",
+            "VER",
+            "S"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "MUS",
+              "note": "Skor Musical 22/25, menandakan bakat tinggi dalam musik, ritme, dan ekspresi artistik."
+            },
+            {
+              "dimension_code": "VER",
+              "note": "Skor Verbal 22/25, menunjukkan kemampuan kuat dalam bahasa, menulis, dan berbicara."
+            },
+            {
+              "dimension_code": "S",
+              "note": "Skor Social 5/6, menandakan minat tinggi pada membantu orang lain dan kerja tim."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "BIMBINGAN KONSELING",
+            "field": "Soshum",
+            "reason": "Kombinasi Social dan Verbal sangat relevan dengan Bimbingan Konseling, di mana kemampuan mendengarkan, berkomunikasi empatik, dan memberi nasihat menjadi inti pekerjaan.",
+            "related_dimensions": [
+              "S",
+              "VER"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "PENDIDIKAN GURU SEKOLAH DASAR/PAUD/TK",
+            "field": "Soshum",
+            "reason": "Pendidikan Guru SD/PAUD/TK membutuhkan kepekaan sosial serta kemampuan verbal untuk menjelaskan konsep dan berinteraksi dengan anak serta orang tua.",
+            "related_dimensions": [
+              "S",
+              "VER"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "ILMU KOMUNIKASI",
+            "field": "Soshum",
+            "reason": "Ilmu Komunikasi memanfaatkan kekuatan Social dan Verbal untuk memahami dan mengelola proses komunikasi interpersonal dan massa.",
+            "related_dimensions": [
+              "S",
+              "VER"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "groq-openai/gpt-oss-120b",
+          "model": "openai/gpt-oss-120b",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:52:23Z",
+          "latency_ms": 1530
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 1529,
+          "tok_in": 1715,
+          "tok_out": 506
+        }
+      ],
+      "config": "groq-openai/gpt-oss-120b",
+      "model": "openai/gpt-oss-120b",
+      "case": "12",
+      "deskripsi": "Musical seri Verbal",
+      "harapan": "ok"
+    },
+    {
+      "http": 200,
+      "wall_ms": 12998,
+      "llm_calls": 2,
+      "latency_ms": 12997,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": false,
+      "tok_in": 1791,
+      "tok_out": 628,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000013",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Siswa menunjukkan profil minat‑bakat yang seimbang dengan skor tinggi pada tiga dimensi dominan: Kinestetik (12), Eksistensial (12), dan Interpersonal (12). Semua dimensi kecerdasan lainnya juga berada pada level menengah (12), sementara skor minat Realistic, Investigative, Artistic, Social, Enterprising, dan Conventional berada pada level rendah (2). Kombinasi Realistic dengan ketiga dimensi dominan menghasilkan tiga rekomendasi jurusan yang menekankan kemampuan fisik, reflektif, dan sosial.",
+          "dominant_dimensions": [
+            "KIN",
+            "EKS",
+            "INTER"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "KIN",
+              "note": "Skor Kinestetik 12/25, menandakan kemampuan kuat dalam koordinasi fisik dan manipulasi objek."
+            },
+            {
+              "dimension_code": "EKS",
+              "note": "Skor Eksistensial 12/25, menunjukkan minat mendalam pada pertanyaan makna hidup dan pemahaman konseptual."
+            },
+            {
+              "dimension_code": "INTER",
+              "note": "Skor Interpersonal 12/25, mencerminkan kemampuan berinteraksi, empati, dan kerja tim yang baik."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "TEKNIK INFORMATIKA/TEKNIK ELEKTRO/ILMU KOMPUTER/TEKNIK AUTOMASI",
+            "field": "Saintek",
+            "reason": "Kombinasi Realistic (minat) dan Kinestetik (dimensi) cocok untuk jurusan Teknik Informatika/Elektro/Ilmu Komputer/Automasi, yang menuntut kemampuan fisik dalam perakitan serta pemahaman teknis.",
+            "related_dimensions": [
+              "R",
+              "KIN"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "FILSAFAT",
+            "field": "Soshum",
+            "reason": "Realistic x Eksistensial mengarahkan pada Filosofi, di mana pendekatan ilmiah (realistic) dipadukan dengan pertanyaan mendasar tentang eksistensi.",
+            "related_dimensions": [
+              "R",
+              "EKS"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "MANAJEMEN REKAYASA KONSTRUKSI/TEKNIK SIPIL",
+            "field": "Campuran",
+            "reason": "Realistic x Interpersonal cocok untuk Manajemen Rekayasa/Konstruksi, menggabungkan kerja lapangan (realistic) dengan koordinasi tim dan stakeholder (interpersonal).",
+            "related_dimensions": [
+              "R",
+              "INTER"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "groq-openai/gpt-oss-120b",
+          "model": "openai/gpt-oss-120b",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:53:01Z",
+          "latency_ms": 12997
+        }
+      },
+      "calls": [
+        {
+          "ok": false,
+          "ms": 11088,
+          "error": "LLMUpstreamError",
+          "detail": "<urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "ok": true,
+          "ms": 1907,
+          "tok_in": 1791,
+          "tok_out": 628
+        }
+      ],
+      "config": "groq-openai/gpt-oss-120b",
+      "model": "openai/gpt-oss-120b",
+      "case": "13",
+      "deskripsi": "semua skor sama",
+      "harapan": "ok"
+    },
+    {
+      "http": 200,
+      "wall_ms": 1140,
+      "llm_calls": 1,
+      "latency_ms": 1140,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1434,
+      "tok_out": 344,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000014",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Siswa SMA IPA ini menunjukkan dominasi pada dimensi Logic Math (skor 22/25) dan Conventional (skor 5/6). Minat teratasnya adalah Conventional, sementara bakat teratasnya terletak pada Matematika Logic. Semua dimensi lain berada pada level menengah, menandakan kemampuan yang seimbang namun tidak menonjol di bidang lain.",
+          "dominant_dimensions": [
+            "LOG",
+            "C"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "LOG",
+              "note": "Logic Math dengan skor 22 menunjukkan kemampuan kuat dalam analisis, pemecahan masalah, dan penggunaan logika matematika."
+            },
+            {
+              "dimension_code": "C",
+              "note": "Conventional dengan skor 5 menandakan kecenderungan tinggi dalam mengorganisir data, mengikuti prosedur, dan bekerja secara sistematis."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "AKUNTANSI",
+            "field": "Campuran",
+            "reason": "Akuntansi memadukan kemampuan logika matematika (LOG) untuk analisis keuangan dan kecenderungan konvensional (C) dalam pencatatan serta prosedur yang terstruktur.",
+            "related_dimensions": [
+              "C",
+              "LOG"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "groq-openai/gpt-oss-120b",
+          "model": "openai/gpt-oss-120b",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:53:27Z",
+          "latency_ms": 1140
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 1139,
+          "tok_in": 1434,
+          "tok_out": 344
+        }
+      ],
+      "config": "groq-openai/gpt-oss-120b",
+      "model": "openai/gpt-oss-120b",
+      "case": "14",
+      "deskripsi": "max_recommendations 1",
+      "harapan": "ok"
+    },
+    {
+      "http": 200,
+      "wall_ms": 1666,
+      "llm_calls": 1,
+      "latency_ms": 1666,
+      "error_code": null,
+      "format_ok": true,
+      "first_try_ok": true,
+      "tok_in": 1937,
+      "tok_out": 634,
+      "reason_dim": 1.0,
+      "notes_score": 1.0,
+      "kata_terlarang": 0,
+      "body": {
+        "assessment_id": "00000000-0000-4000-8000-000000000015",
+        "status": "draft",
+        "interpretation": {
+          "summary": "Siswa menunjukkan kekuatan utama pada dimensi Spasial dengan skor 21/25, serta potensi tinggi pada dimensi Realistic (5/6) dan Artistic (5/6). Semua dimensi lain berada pada level menengah (12/25). Minat teratas Realistic dan Artistic selaras dengan bakat Spasial, menandakan kemampuan visualisasi tiga dimensi, pemahaman bentuk, serta kreativitas dalam merancang ruang dan objek.",
+          "dominant_dimensions": [
+            "SPA",
+            "R",
+            "A"
+          ],
+          "dimension_notes": [
+            {
+              "dimension_code": "SPA",
+              "note": "Skor Spasial 21, sangat tinggi, menandakan kemampuan visualisasi bentuk tiga dimensi."
+            },
+            {
+              "dimension_code": "R",
+              "note": "Skor Realistic 5 dari 6, menunjukkan kecenderungan praktis dan teknis."
+            },
+            {
+              "dimension_code": "A",
+              "note": "Skor Artistic 5 dari 6, mencerminkan kreativitas dan sensasi estetika."
+            }
+          ]
+        },
+        "recommendations": [
+          {
+            "rank": 1,
+            "major": "ARSITEKTUR",
+            "field": "Saintek",
+            "reason": "Arsitektur menggabungkan Realistic dan Spasial (R & SPA), cocok dengan skor tinggi Spasial (21) dan Realistic (5).",
+            "related_dimensions": [
+              "R",
+              "SPA"
+            ]
+          },
+          {
+            "rank": 2,
+            "major": "DESAIN INTERIOR",
+            "field": "Saintek",
+            "reason": "Desain Interior memadukan Artistic dan Spasial (A & SPA), selaras dengan skor Artistic (5) dan Spasial (21).",
+            "related_dimensions": [
+              "A",
+              "SPA"
+            ]
+          },
+          {
+            "rank": 3,
+            "major": "TEKNIK SIPIL",
+            "field": "Saintek",
+            "reason": "Teknik Sipil membutuhkan Realistic dan Spasial (R & SPA), sesuai dengan kekuatan pada kedua dimensi tersebut.",
+            "related_dimensions": [
+              "R",
+              "SPA"
+            ]
+          },
+          {
+            "rank": 4,
+            "major": "SENI RUPA DAN DESIGN",
+            "field": "Saintek",
+            "reason": "Seni Rupa dan Design mengandalkan Artistic serta Spasial (A & SPA), cocok dengan profil kreatif dan visual siswa.",
+            "related_dimensions": [
+              "A",
+              "SPA"
+            ]
+          },
+          {
+            "rank": 5,
+            "major": "GEODESI & GEOMATIKA",
+            "field": "Saintek",
+            "reason": "Geodesi & Geomatika memerlukan Realistic dan Spasial (R & SPA), cocok dengan skor tinggi pada kedua dimensi.",
+            "related_dimensions": [
+              "R",
+              "SPA"
+            ]
+          }
+        ],
+        "disclaimer": "Draf ini disusun dengan bantuan AI berdasarkan skor tes dan wajib ditinjau konsultan Sanedu sebelum digunakan.",
+        "meta": {
+          "contract_version": "0.1",
+          "config_id": "groq-openai/gpt-oss-120b",
+          "model": "openai/gpt-oss-120b",
+          "prompt_version": "p1",
+          "generated_at": "2026-12-18T06:53:53Z",
+          "latency_ms": 1666
+        }
+      },
+      "calls": [
+        {
+          "ok": true,
+          "ms": 1666,
+          "tok_in": 1937,
+          "tok_out": 634
+        }
+      ],
+      "config": "groq-openai/gpt-oss-120b",
+      "model": "openai/gpt-oss-120b",
+      "case": "15",
+      "deskripsi": "max_recommendations 5, seri minat",
+      "harapan": "ok"
+    }
+  ]
+}

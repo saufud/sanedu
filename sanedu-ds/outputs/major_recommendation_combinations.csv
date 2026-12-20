@@ -1,0 +1,315 @@
+﻿mapping_id,interest_category,talent_category,combination_description,recommendation_count_extracted,source_book,source_pdf,source_pdf_page_start,source_pdf_page_end,source_book_page_start,source_book_page_end,extraction_status
+REALISTIC_EKSISTENSIAL,Realistic,Eksistensial,"Menggabungkan Minat Realistic dan Bakat Eksistensial ini agak unik, karena yang satu cenderung praktis
+dan konkret, sementara yang lain lebih abstrak dan filosofis. Namun, justru di sinilah letak kekuatannya,
+individu ini bisa mencari makna dan tujuan dalam pekerjaan yang praktis dan nyata, atau menggunakan
+keterampilan praktis untuk mengeksplorasi isu-isu eksistensial.",15,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,20,22,15,17,needs_review
+REALISTIC_KINESTETIK,Realistic,Kinestetik,"Ketika Minat Realistic berpadu dengan Bakat Kinestetik, kita akan menemukan individu yang sangat suka
+melakukan sesuatu secara fisik dan menciptakan hasil yang nyata. Mereka bukan hanya ingin melihat teori,
+tapi langsung ingin mempraktikkannya, membangun, memperbaiki, atau bahkan menampilkan sesuatu dengan
+gerakan tubuh mereka.",15,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,23,24,18,19,needs_review
+REALISTIC_MATEMATIKA_LOGIC,Realistic,Matematika Logic,"Ketika Minat Realistic berpadu dengan Bakat Matematika Logic, kita akan menemukan individu yang tidak
+hanya suka melakukan sesuatu secara praktis, tetapi juga menggunakan logika dan perhitungan yang presisi
+dalam setiap langkahnya. Mereka adalah pemikir analitis yang juga seorang pelaksana, suka memecahkan
+masalah dunia nyata dengan pendekatan yang terstruktur dan berdasarkan data.",14,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,25,26,20,21,needs_review
+REALISTIC_LINGUISTIK,Realistic,Linguistik,"Menggabungkan Minat Realistic dengan Bakat Linguistik mungkin terlihat tidak biasa pada pandangan
+pertama, karena Realistic cenderung pada tindakan dan objek, sementara Linguistik fokus pada kata-kata dan
+komunikasi. Namun, kombinasi ini sangat kuat untuk individu yang dapat mengkomunikasikan informasi teknis
+atau praktis dengan sangat jelas dan persuasif, atau mereka yang menggunakan bahasa untuk memahami dan
+menjelaskan dunia nyata yang konkret. Mereka bisa menjadi jembatan antara dunia praktis dan dunia
+komunikasi.",13,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,27,28,22,23,needs_review
+REALISTIC_INTRAPERSONAL,Realistic,Intrapersonal,"Ketika Minat Realistic berpadu dengan Bakat Intrapersonal, kita akan menemukan individu yang suka bekerja
+secara mandiri dan fokus pada tugas-tugas praktis, sambil secara bersamaan merenungkan proses, tujuan, dan
+dampak pribadi dari pekerjaan mereka. Mereka mungkin adalah individu yang sangat terorganisir, disiplin, dan
+memiliki standar kerja yang tinggi karena pemahaman diri yang kuat mendorong mereka untuk terus
+meningkatkan kualitas hasil karya konkret mereka. Mereka mencari makna dan pertumbuhan pribadi dalam
+pekerjaan yang tangible.",13,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,29,30,24,25,needs_review
+REALISTIC_INTERPERSONAL,Realistic,Interpersonal,"Ketika Minat Realistic berpadu dengan Bakat Interpersonal, kita akan menemukan individu yang suka
+melakukan pekerjaan praktis atau teknis, tetapi mereka juga sangat baik dalam berinteraksi dan berkolaborasi
+dengan orang lain dalam konteks pekerjaan tersebut. Mereka bisa menjadi pemimpin tim proyek konstruksi,
+instruktur teknis yang empatik, atau konsultan yang mampu menerjemahkan kebutuhan teknis ke bahasa
+awam dan sebaliknya. Mereka adalah pelaksana yang juga komunikator ulung.",10,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,31,32,26,27,needs_review
+REALISTIC_NATURALISTIK,Realistic,Naturalistik,"Ketika Minat Realistic berpadu dengan Bakat Naturalistik, kita akan menemukan individu yang sangat suka
+bekerja secara langsung dengan alam dan objek-objek alami. Mereka bukan hanya mengamati atau
+mengagumi alam, tetapi mereka ingin terlibat aktif dalam mengelola, merawat, mempelajari, atau
+memanfaatkan sumber daya alam secara praktis. Mereka adalah individu yang ""hands-on"" di lingkungan alami.",13,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,33,34,28,29,needs_review
+REALISTIC_VERBAL,Realistic,Verbal,"Ketika Minat Realistic berpadu dengan Bakat Verbal, kita akan menemukan individu yang suka melakukan
+pekerjaan praktis atau teknis, tetapi mereka juga sangat mahir dalam menggunakan kata-kata untuk
+menjelaskan, mendokumentasikan, atau mengkomunikasikan hal-hal yang berkaitan dengan pekerjaan fisik
+atau teknis tersebut. Mereka adalah orang-orang yang bisa menerjemahkan konsep teknis yang rumit menjadi
+bahasa yang mudah dipahami, atau sebaliknya. Mereka efektif dalam pelatihan, presentasi, dan penulisan yang
+berhubungan dengan dunia nyata.",13,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,35,36,30,31,needs_review
+REALISTIC_SPASIAL,Realistic,Spasial,"Ketika Minat Realistic berpadu dengan Bakat Spasial, kita akan menemukan individu yang sangat suka bekerja
+dengan objek fisik dan ruang, serta memiliki kemampuan luar biasa untuk membayangkan, merancang, dan
+menciptakan struktur atau bentuk nyata. Mereka adalah pemecah masalah praktis yang bisa
+memvisualisasikan solusi dalam bentuk tiga dimensi, baik itu membangun sesuatu, merancang tata letak, atau
+memanipulasi objek di lingkungan. Mereka akan unggul dalam bidang yang membutuhkan perpaduan antara
+keterampilan praktis dan pemikiran visual-spasial.",15,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,37,39,32,34,needs_review
+INVESTIGATIVE_EKSISTENSIAL,Investigative,Eksistensial,"Ketika Minat Investigative berpadu dengan Bakat Eksistensial, kita akan menemukan individu yang tidak hanya
+memiliki rasa ingin tahu yang mendalam terhadap dunia, tetapi juga terdorong untuk memahami makna,
+tujuan, dan implikasi filosofis dari setiap penemuan atau pengetahuan yang mereka gali. Mereka adalah para
+peneliti yang mencari bukan hanya ""apa"" dan ""bagaimana"", tetapi juga ""mengapa"" dan ""untuk apa"". Mereka
+ingin ilmu yang mereka tekuni tidak hanya berhenti pada data, tetapi juga menyentuh esensi keberadaan.",15,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,40,42,35,37,needs_review
+INVESTIGATIVE_KINESTETIK,Investigative,Kinestetik,"Ketika Minat Investigative berpadu dengan Bakat Kinestetik, kita akan menemukan individu yang suka
+melakukan riset dan analisis dengan pendekatan yang sangat praktis dan melibatkan aktivitas fisik atau
+manipulasi objek. Mereka tidak hanya berpikir tentang bagaimana sesuatu bekerja, tetapi juga ingin secara
+fisik membongkar, merakit, menguji, atau mengamati objek untuk mendapatkan data dan pemahaman yang
+mendalam. Mereka adalah peneliti yang ""hands-on"" dan ""eksperimental"", yang membutuhkan gerakan dan
+tindakan fisik untuk memvalidasi atau membuktikan teori.",14,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,43,44,38,39,needs_review
+INVESTIGATIVE_MATEMATIKA_LOGIC,Investigative,Matematika Logic,"Ketika Minat Investigative berpadu dengan Bakat Matematika Logic, kita akan menemukan individu yang
+sangat tertarik untuk menyelidiki, menganalisis, dan memecahkan masalah menggunakan kerangka berpikir
+yang logis, sistematis, dan berbasis angka atau data. Mereka adalah ilmuwan sejati, peneliti, atau insinyur yang
+tidak hanya ingin tahu ""mengapa"" sesuatu terjadi, tetapi juga ""bagaimana"" dan dapat memformulasikannya
+dalam bentuk model, persamaan, atau algoritma yang akurat. Mereka sangat efisien dalam menghadapi
+kompleksitas dan menemukan solusi yang presisi.",15,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,45,46,40,41,needs_review
+INVESTIGATIVE_LINGUISTIK,Investigative,Linguistik,"Ketika Minat Investigative berpadu dengan Bakat Linguistik, kita akan menemukan individu yang tidak hanya
+ingin menggali dan memahami informasi secara mendalam, tetapi juga sangat terampil dalam
+mengartikulasikan penemuan dan analisis mereka melalui bahasa. Mereka adalah peneliti yang mampu
+mengkomunikasikan hasil risetnya dengan sangat jelas, persuasif, dan akurat, baik secara tertulis maupun lisan.
+Mereka bisa menjadi jembatan antara dunia ilmiah yang kompleks dan publik yang lebih luas.",14,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,47,48,42,43,needs_review
+INVESTIGATIVE_INTRAPERSONAL,Investigative,Intrapersonal,"Ketika Minat Investigative berpadu dengan Bakat Intrapersonal, kita akan menemukan individu yang sangat
+mandiri dan fokus dalam melakukan penelitian atau analisis. Mereka memiliki dorongan internal yang kuat
+untuk menyelami suatu topik, menganalisis secara mendalam, dan menemukan pemahaman yang murni
+berdasarkan refleksi dan pemikiran pribadi mereka. Mereka seringkali adalah pemikir orisinal yang mampu
+bekerja secara otonom dalam mencari kebenaran, serta mampu menarik kesimpulan berdasarkan pemahaman
+diri yang kuat terhadap masalah yang sedang diinvestigasi.",15,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,49,51,44,46,needs_review
+INVESTIGATIVE_INTERPERSONAL,Investigative,Interpersonal,".
+Ketika Minat Investigative berpadu dengan Bakat Interpersonal, kita akan menemukan individu yang suka
+menganalisis, meneliti, dan memecahkan masalah, tetapi mereka melakukannya dengan melibatkan dan
+memahami orang lain. Mereka bukan hanya ilmuwan di balik layar, melainkan juga komunikator ulung yang
+mampu mengumpulkan informasi dari berbagai sumber manusia, berkolaborasi dalam tim penelitian, dan
+menjelaskan temuan kompleks kepada khalayak yang beragam. Mereka menggunakan kemampuan analitisnya
+untuk memahami dinamika sosial dan psikologis, serta memanfaatkan keterampilan interpersonalnya untuk
+menggali informasi, membangun konsensus, atau memimpin tim investigasi.",15,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,52,54,47,49,needs_review
+INVESTIGATIVE_NATURALISTIK,Investigative,Naturalistik,"Ketika Minat Investigative berpadu dengan Bakat Naturalistik, kita akan menemukan individu yang terdorong
+untuk meneliti, menganalisis, dan memahami secara mendalam fenomena alam, ekosistem, atau organisme
+hidup. Mereka bukan hanya sekadar mengamati alam, tetapi juga ingin mencari tahu ""mengapa"" dan
+""bagaimana"" alam bekerja, menggunakan pendekatan ilmiah dan metodis. Mereka adalah ilmuwan alam sejati
+yang suka melakukan penelitian lapangan, eksperimen, dan analisis data untuk mengungkap rahasia alam
+semesta.",14,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,55,57,50,52,needs_review
+INVESTIGATIVE_VERBAL,Investigative,Verbal,"Ketika Minat Investigative berpadu dengan Bakat Verbal, kita akan menemukan individu yang tidak hanya ingin
+menggali dan memahami informasi secara mendalam, tetapi juga sangat terampil dalam mengartikulasikan
+penemuan dan analisis mereka melalui bahasa. Mereka adalah peneliti yang mampu mengkomunikasikan hasil
+risetnya dengan sangat jelas, persuasif, dan akurat, baik secara tertulis maupun lisan. Mereka bisa menjadi
+jembatan antara dunia ilmiah yang kompleks dan publik yang lebih luas.",14,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,58,59,53,54,needs_review
+INVESTIGATIVE_SPASIAL,Investigative,Spasial,"Ketika Minat Investigative berpadu dengan Bakat Spasial, kita akan menemukan individu yang tertarik untuk
+menyelidiki, menganalisis, dan memecahkan masalah yang berkaitan dengan ruang, bentuk, dan tata letak.
+Mereka adalah para peneliti yang menggunakan kemampuan visualisasi dan pemahaman spasial mereka untuk
+menemukan pola, struktur, atau hubungan tersembunyi dalam data geografis, desain, atau sistem yang
+kompleks. Mereka tidak hanya melihat data, tetapi juga bisa ""membayangkan"" data tersebut dalam bentuk
+visual dan spasial untuk mendapatkan pemahaman yang lebih dalam.",14,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,60,62,55,57,needs_review
+SOCIAL_EKSISTENSIAL,Social,Eksistensial,"Ketika Minat Social berpadu dengan Bakat Eksistensial, kita akan menemukan individu yang sangat peduli
+terhadap kesejahteraan orang lain, bukan hanya secara fisik atau material, tetapi juga dalam pencarian makna
+dan tujuan hidup mereka. Mereka adalah penolong yang ingin membantu orang lain memahami diri mereka
+sendiri, mengatasi krisis eksistensial, dan menemukan tempat mereka di dunia. Mereka tidak hanya
+memberikan dukungan praktis, tetapi juga bimbingan spiritual atau filosofis.",11,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,63,64,58,59,needs_review
+SOCIAL_KINESTETIK,Social,Kinestetik,"Ketika Minat Social berpadu dengan Bakat Kinestetik, kita akan menemukan individu yang suka membantu
+atau berinteraksi dengan orang lain melalui aktivitas fisik atau gerakan tubuh. Mereka adalah orang-orang yang
+memberikan dukungan, pengajaran, atau terapi yang melibatkan sentuhan, demonstrasi fisik, atau partisipasi
+dalam kegiatan kelompok yang aktif. Mereka menggunakan tubuh mereka sebagai alat untuk mengajar,
+menyembuhkan, atau memfasilitasi interaksi sosial.",10,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,65,66,60,61,needs_review
+SOCIAL_MATEMATIKA_LOGIC,Social,Matematika Logic,"Ketika Minat Social berpadu dengan Bakat Matematika Logic, kita akan menemukan individu yang peduli
+terhadap masalah sosial dan kesejahteraan manusia, serta memiliki kemampuan analitis dan logis yang kuat
+untuk memecahkan masalah tersebut secara sistematis. Mereka adalah para penolong yang tidak hanya
+mengandalkan intuisi atau empati, tetapi juga menggunakan data, statistik, dan penalaran yang presisi untuk
+memahami akar masalah sosial, mengukur dampak intervensi, dan merancang solusi yang berbasis bukti.",15,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,67,69,62,64,needs_review
+SOCIAL_LINGUISTIK,Social,Linguistik,"Ketika Minat Social berpadu dengan Bakat Linguistik, kita akan menemukan individu yang sangat terampil
+dalam menggunakan bahasa untuk berinteraksi, membantu, mengajar, dan memfasilitasi komunikasi
+antarmanusia. Mereka adalah para penolong yang kekuatannya terletak pada kata-kata—baik lisan maupun
+tulisan—untuk membujuk, mengedukasi, memediasi, atau menyatukan orang demi tujuan sosial. Mereka
+mampu menyampaikan pesan kompleks dengan jelas, mendengarkan secara aktif, dan menggunakan bahasa
+untuk membangun pemahaman dan hubungan yang kuat.",13,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,70,71,65,66,needs_review
+SOCIAL_INTRAPERSONAL,Social,Intrapersonal,"Ketika Minat Social berpadu dengan Bakat Intrapersonal, kita akan menemukan individu yang peduli dan ingin
+membantu orang lain, namun mereka melakukannya dengan didasari oleh pemahaman diri yang kuat, empati
+yang mendalam, dan refleksi pribadi. Mereka adalah para penolong yang mampu memahami dan berinteraksi
+secara efektif dengan orang lain karena mereka terlebih dahulu memahami diri sendiri. Mereka bisa menjadi
+fasilitator yang bijaksana, konselor yang peka, atau pemimpin yang inspiratif karena kemampuan mereka untuk
+terhubung dengan diri sendiri dan orang lain secara autentik.",12,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,72,73,67,68,needs_review
+SOCIAL_INTERPERSONAL,Social,Interpersonal,"Ketika kedua ini digabungkan, yaitu Minat Social yang kuat dengan Bakat Interpersonal yang juga menonjol,
+kita akan menemukan individu yang sangat mahir dalam membangun dan memanfaatkan hubungan dengan
+orang lain untuk tujuan membantu atau melayani. Mereka bukan hanya peduli, tetapi juga memiliki
+keterampilan alami untuk berinteraksi, berkomunikasi, dan memimpin orang lain menuju tujuan bersama,
+terutama dalam konteks kesejahteraan sosial. Mereka adalah sosok yang bisa menggerakkan, memediasi, dan
+menginspirasi karena kemampuan mereka untuk terhubung secara mendalam dan efektif dengan berbagai
+individu dan kelompok.",13,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,74,75,69,70,needs_review
+SOCIAL_NATURALISTIK,Social,Naturalistik,"Ketika Minat Social berpadu dengan Bakat Naturalistik, kita akan menemukan individu yang memiliki
+kepedulian yang mendalam terhadap alam dan lingkungan, dan mereka ingin secara aktif melibatkan orang
+lain dalam upaya konservasi, pendidikan lingkungan, atau pembangunan komunitas yang berkelanjutan.
+Mereka adalah para penolong yang fokus pada hubungan antara manusia dan alam, berusaha memfasilitasi
+harmoni, mengedukasi, atau memimpin inisiatif sosial yang berorientasi lingkungan.",10,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,76,77,71,72,needs_review
+SOCIAL_VERBAL,Social,Verbal,"Ketika Minat Social berpadu dengan Bakat Verbal, kita akan menemukan individu yang sangat terampil dalam
+menggunakan bahasa untuk berinteraksi, membantu, mengajar, dan memfasilitasi komunikasi antarmanusia.
+Mereka adalah para penolong yang kekuatannya terletak pada kata-kata—baik lisan maupun tulisan—untuk
+membujuk, mengedukasi, memediasi, atau menyatukan orang demi tujuan sosial. Mereka mampu
+menyampaikan pesan kompleks dengan jelas, mendengarkan secara aktif, dan menggunakan bahasa untuk
+membangun pemahaman dan hubungan yang kuat.",14,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,78,80,73,75,needs_review
+SOCIAL_SPASIAL,Social,Spasial,"Ketika Minat Social berpadu dengan Bakat Spasial, kita akan menemukan individu yang memiliki kepedulian
+sosial yang kuat dan ingin membantu orang lain, namun mereka menggunakan kemampuan visualisasi dan
+pemahaman ruang untuk mencapai tujuan tersebut. Mereka adalah para penolong yang mampu merancang
+lingkungan, memvisualisasikan data demografi, atau menggunakan alat bantu visual untuk mengedukasi dan
+memfasilitasi interaksi sosial. Mereka bisa menjadi perencana kota yang berempati, desainer ruang publik yang
+inklusif, atau pendidik yang menggunakan media visual untuk menjelaskan isu-isu sosial.",12,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,81,82,76,77,needs_review
+ARTISTIC_EKSISTENSIAL,Artistic,Eksistensial,"Ketika Minat Artistic berpadu dengan Bakat Eksistensial, kita akan menemukan individu yang mampu
+mengekspresikan pemikiran mendalam tentang makna kehidupan, keberadaan, dan kondisi manusia melalui
+medium artistik mereka. Mereka bukan hanya menciptakan karya yang indah atau orisinal, tetapi karya-karya
+tersebut menjadi sarana untuk mengeksplorasi, mempertanyakan, atau merefleksikan isu-isu filosofis dan
+eksistensial. Mereka mencari keindahan dalam kebenaran universal dan seringkali menggunakan seni sebagai
+bahasa untuk menyampaikan pesan-pesan yang mendalam tentang kemanusiaan.",14,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,83,84,78,79,needs_review
+ARTISTIC_KINESTETIK,Artistic,Kinestetik,"Ketika Minat Artistic berpadu dengan Bakat Kinestetik, kita akan menemukan individu yang mengekspresikan
+kreativitas dan keindahan melalui gerakan tubuh, manipulasi fisik, atau proses penciptaan yang melibatkan
+keterampilan tangan. Mereka adalah seniman yang karyanya tidak hanya membutuhkan imajinasi, tetapi juga
+eksekusi fisik yang presisi, kekuatan, kelenturan, atau koordinasi. Mereka bisa menjadi penampil yang
+memukau, perajin yang terampil, atau desainer yang mampu mengubah ide abstrak menjadi bentuk fisik yang
+indah.",10,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,85,86,80,81,needs_review
+ARTISTIC_MATEMATIKA_LOGIC,Artistic,Matematika Logic,"Ketika Minat Artistic berpadu dengan Bakat Matematika Logic, kita akan menemukan individu yang mampu
+menciptakan karya seni atau desain yang tidak hanya indah dan orisinal, tetapi juga didasari oleh struktur,
+logika, dan presisi. Mereka adalah seniman atau desainer yang menggunakan pemikiran analitis dan sistematis
+untuk memecahkan masalah estetika, menciptakan pola yang kompleks, atau merancang sistem kreatif yang
+efisien. Mereka melihat keindahan dalam struktur dan harmoni matematis.",13,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,87,88,82,83,needs_review
+ARTISTIC_LINGUISTIK,Artistic,Linguistik,"Ketika Minat Artistic berpadu dengan Bakat Linguistik, kita akan menemukan individu yang mengekspresikan
+kreativitas dan imajinasi mereka melalui kekuatan kata-kata dan bahasa. Mereka adalah seniman yang
+""bersuara"", baik melalui tulisan, pidato, atau narasi. Mereka mampu menciptakan karya yang indah secara
+verbal, menggunakan bahasa untuk melukis gambaran, membangkitkan emosi, atau menyampaikan ide-ide
+orisinal. Mereka bisa menjadi penulis yang memukau, penyair yang menyentuh jiwa, atau pencerita yang
+memikat.",12,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,89,90,84,85,needs_review
+ARTISTIC_INTRAPERSONAL,Artistic,Intrapersonal,"Ketika Minat Artistic berpadu dengan Bakat Intrapersonal, kita akan menemukan individu yang mampu
+mengekspresikan dunia batin, emosi, dan pemikiran personal mereka secara mendalam melalui karya seni.
+Mereka adalah seniman yang menggunakan proses kreatif sebagai bentuk introspeksi dan eksplorasi diri. Karya
+mereka seringkali sangat personal, otentik, dan merefleksikan perjalanan batin atau pandangan unik mereka
+tentang dunia. Mereka menemukan makna dan kepuasan dalam proses penciptaan yang bersifat pribadi dan
+reflektif.",13,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,91,92,86,87,needs_review
+ARTISTIC_INTERPERSONAL,Artistic,Interpersonal,"Ketika Minat Artistic berpadu dengan Bakat Interpersonal, kita akan menemukan individu yang mampu
+menggunakan kreativitas dan ekspresi artistik mereka sebagai sarana untuk berinteraksi, menginspirasi, atau
+terhubung dengan orang lain. Mereka adalah seniman yang karyanya tidak hanya berbicara tentang diri mereka
+sendiri, tetapi juga menjadi jembatan untuk komunikasi sosial, memicu dialog, atau memfasilitasi pengalaman
+bersama. Mereka unggul dalam kolaborasi kreatif, mengajar seni, atau menggunakan seni sebagai alat untuk
+mempengaruhi emosi dan pemahaman khalayak.",13,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,93,94,88,89,needs_review
+ARTISTIC_NATURALISTIK,Artistic,Naturalistik,"Ketika Minat Artistic berpadu dengan Bakat Naturalistik, kita akan menemukan individu yang terinspirasi oleh
+keindahan alam dan menggunakan medium artistik mereka untuk menginterpretasikan, mereplikasi, atau
+merayakan dunia alami. Mereka adalah seniman yang terhubung erat dengan lingkungan, mengamati detail
+flora, fauna, atau lanskap, dan kemudian menyalurkan pengamatan tersebut ke dalam bentuk-bentuk kreatif.
+Karya mereka seringkali menyuarakan kepedulian terhadap lingkungan atau sekadar mengundang penonton
+untuk mengapresiasi keajaiban alam.",12,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,95,96,90,91,needs_review
+ARTISTIC_VERBAL,Artistic,Verbal,"Ketika Minat Artistic berpadu dengan Bakat Verbal, kita akan menemukan individu yang mengekspresikan
+kreativitas dan imajinasi mereka melalui kekuatan kata-kata dan bahasa. Mereka adalah seniman yang
+""bersuara"", baik melalui tulisan, pidato, atau narasi. Mereka mampu menciptakan karya yang indah secara
+verbal, menggunakan bahasa untuk melukis gambaran, membangkitkan emosi, atau menyampaikan ide-ide
+orisinal. Mereka bisa menjadi penulis yang memukau, penyair yang menyentuh jiwa, atau pencerita yang
+memikat.",12,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,97,98,92,93,needs_review
+ARTISTIC_SPASIAL,Artistic,Spasial,"Ketika Minat Artistic berpadu dengan Bakat Spasial, kita akan menemukan individu yang mampu menciptakan
+karya seni atau desain yang tidak hanya indah dan orisinal, tetapi juga memiliki pemahaman mendalam tentang
+ruang, bentuk, dan dimensi. Mereka adalah seniman atau desainer yang dapat memvisualisasikan ide-ide
+abstrak dalam bentuk tiga dimensi, merancang lingkungan yang menarik, atau menciptakan objek yang secara
+estetis dan fungsional bekerja dalam ruang. Mereka melihat dunia sebagai kanvas tiga dimensi untuk ekspresi
+kreatif.",11,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,99,100,94,95,needs_review
+ENTERPRISING_EKSISTENSIAL,Enterprising,Eksistensial,"Ketika Minat Enterprising berpadu dengan Bakat Eksistensial, kita akan menemukan individu yang memiliki
+dorongan kuat untuk memimpin dan mencapai tujuan, namun mereka melakukannya dengan didasari oleh
+pemahaman mendalam tentang nilai-nilai, etika, dan dampak jangka panjang pada masyarakat atau
+keberadaan manusia. Mereka adalah pemimpin yang tidak hanya fokus pada profit atau kekuasaan semata,
+tetapi juga mencari makna yang lebih dalam dalam setiap usaha mereka. Mereka ingin membangun sesuatu
+yang tidak hanya sukses secara materi, tetapi juga memiliki tujuan yang mulia, berkelanjutan, dan memberikan
+kontribusi yang berarti bagi dunia.",13,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,101,102,96,97,needs_review
+ENTERPRISING_KINESTETIK,Enterprising,Kinestetik,"Ketika Minat Enterprising berpadu dengan Bakat Kinestetik, kita akan menemukan individu yang memiliki
+dorongan kuat untuk memimpin, mengelola, atau mempromosikan, dan mereka melakukannya melalui
+aktivitas fisik, gerakan, atau keterampilan manual. Mereka adalah para pengusaha atau pemimpin yang tidak
+takut untuk kotor tangan, mendemonstrasikan secara langsung, atau menggunakan kemampuan fisik mereka
+untuk mencapai tujuan dan memotivasi orang lain. Mereka bisa menjadi pelatih yang inspiratif, manajer proyek
+yang aktif di lapangan, atau pengusaha di bidang yang membutuhkan keterampilan fisik dan kepemimpinan.",10,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,103,104,98,99,needs_review
+ENTERPRISING_MATEMATIKA_LOGIC,Enterprising,Matematika Logic,"Ketika Minat Enterprising berpadu dengan Bakat Matematika Logic, kita akan menemukan individu yang
+memiliki dorongan kuat untuk memimpin dan mencapai tujuan bisnis atau organisasi, dan mereka
+melakukannya dengan pendekatan yang sangat analitis, strategis, dan berbasis data. Mereka adalah para
+pemimpin yang tidak hanya pandai memotivasi, tetapi juga mampu membuat keputusan yang tepat
+berdasarkan analisis angka, model statistik, dan penalaran logis yang tajam. Mereka menggabungkan ambisi
+dengan kecerdasan analitis untuk mencapai keberhasilan.",15,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,105,107,100,102,needs_review
+ENTERPRISING_LINGUISTIK,Enterprising,Linguistik,"Ketika Minat Enterprising berpadu dengan Bakat Linguistik, kita akan menemukan individu yang memiliki
+dorongan kuat untuk memimpin, mempromosikan, atau mempengaruhi, dan mereka melakukannya dengan
+sangat terampil menggunakan kata-kata dan bahasa. Mereka adalah pemimpin atau pengusaha yang mampu
+mengartikulasikan visi mereka dengan jelas, menjual ide atau produk dengan persuasif, dan membangun
+jaringan melalui komunikasi yang efektif. Kemampuan verbal mereka menjadi alat utama untuk membujuk,
+bernegosiasi, dan memimpin di berbagai situasi, baik dalam presentasi, negosiasi bisnis, atau kampanye
+pemasaran.",13,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,108,109,103,104,needs_review
+ENTERPRISING_INTRAPERSONAL,Enterprising,Intrapersonal,"Ketika Minat Enterprising berpadu dengan Bakat Intrapersonal, kita akan menemukan individu yang memiliki
+dorongan kuat untuk memimpin dan mencapai tujuan, namun mereka melakukannya dengan kesadaran diri
+yang tinggi, integritas, dan seringkali didasari oleh motivasi internal yang kuat. Mereka adalah pemimpin atau
+pengusaha yang tidak hanya fokus pada hasil eksternal, tetapi juga pada pengembangan diri, refleksi etis, dan
+kepemimpinan yang autentik. Mereka mampu mengambil keputusan berani karena pemahaman yang jernih
+tentang nilai-nilai dan kekuatan pribadi mereka.",12,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,110,111,105,106,needs_review
+ENTERPRISING_INTERPERSONAL,Enterprising,Interpersonal,"Ketika Minat Enterprising berpadu dengan Bakat Interpersonal, kita akan menemukan individu yang memiliki
+dorongan alami untuk memimpin, memengaruhi, dan mencapai tujuan, dan mereka melakukannya dengan
+sangat mahir dalam membangun serta memanfaatkan hubungan dengan orang lain. Mereka adalah pemimpin
+atau pengusaha yang tidak hanya berani mengambil risiko, tetapi juga sangat terampil dalam memotivasi tim,
+bernegosiasi dengan klien, membangun jaringan yang luas, dan menginspirasi orang lain untuk bekerja sama
+demi mencapai visi mereka. Mereka adalah people-person yang ambisius dan berorientasi pada hasil.",12,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,112,113,107,108,needs_review
+ENTERPRISING_NATURALISTIK,Enterprising,Naturalistik,"Ketika Minat Enterprising berpadu dengan Bakat Naturalistik, kita akan menemukan individu yang memiliki
+dorongan kuat untuk memimpin dan mencapai tujuan ekonomi atau organisasi di sektor yang berkaitan dengan
+alam atau lingkungan. Mereka adalah para pengusaha, manajer, atau pemimpin yang melihat peluang dalam
+pemanfaatan, pengelolaan, atau perlindungan sumber daya alam. Mereka bisa menjadi pengembang
+agrowisata, manajer konservasi, atau pengusaha di bidang energi terbarukan, yang menggabungkan ambisi
+bisnis dengan apresiasi dan pemahaman tentang alam.",11,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,114,115,109,110,needs_review
+ENTERPRISING_VERBAL,Enterprising,Verbal,"Ketika Minat Enterprising berpadu dengan Bakat Verbal, kita akan menemukan individu yang memiliki
+dorongan kuat untuk memimpin, mempromosikan, atau mempengaruhi, dan mereka melakukannya dengan
+sangat terampil menggunakan kata-kata dan bahasa. Mereka adalah pemimpin atau pengusaha yang mampu
+mengartikulasikan visi mereka dengan jelas, menjual ide atau produk dengan persuasif, dan membangun
+jaringan melalui komunikasi yang efektif. Kemampuan verbal mereka menjadi alat utama untuk membujuk,
+bernegosiasi, dan memimpin di berbagai situasi, baik dalam presentasi, negosiasi bisnis, atau kampanye
+pemasaran.",12,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,116,117,111,112,needs_review
+ENTERPRISING_SPASIAL,Enterprising,Spasial,"Ketika Minat Enterprising berpadu dengan Bakat Spasial, kita akan menemukan individu yang memiliki
+dorongan kuat untuk memimpin, mengelola, atau membangun bisnis di bidang yang sangat bergantung pada
+visualisasi ruang, desain, dan tata letak. Mereka adalah para pengusaha atau manajer yang tidak hanya
+ambisius, tetapi juga memiliki kemampuan luar biasa untuk memvisualisasikan ide-ide kompleks dalam ruang,
+merancang solusi yang menarik secara visual, dan memimpin proyek yang melibatkan dimensi fisik. Mereka
+melihat peluang bisnis dalam pengembangan properti, desain produk, atau perencanaan spasial.",13,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,118,119,113,114,needs_review
+CONVENTIONAL_EKSISTENSIAL,Conventional,Eksistensial,"Ketika Minat Conventional berpadu dengan Bakat Eksistensial, kita akan menemukan individu yang memiliki
+kecenderungan untuk mengatur dan menata sistem atau informasi, namun mereka melakukannya dengan
+didasari oleh pemahaman yang mendalam tentang makna, nilai, dan tujuan yang lebih besar. Mereka adalah
+individu yang membawa keteraturan pada hal-hal yang kompleks, seringkali dalam upaya untuk
+mengidentifikasi, mengklarifikasi, atau melestarikan nilai-nilai fundamental. Mereka bisa menjadi pengarsip
+yang berdedikasi terhadap sejarah, perencana yang metodis untuk tujuan mulia, atau analis yang terstruktur
+dalam mencari kebenaran yang mendalam. Mereka mencari struktur dalam makna dan makna dalam struktur.",14,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,120,121,115,116,needs_review
+CONVENTIONAL_KINESTETIK,Conventional,Kinestetik,"Ketika Minat Conventional berpadu dengan Bakat Kinestetik, kita akan menemukan individu yang mampu
+mengikuti prosedur dan aturan secara presisi, namun melakukannya dengan keahlian fisik atau manipulasi
+manual yang terampil. Mereka adalah orang-orang yang membawa keteraturan dan efisiensi pada tugas-tugas
+yang membutuhkan ketelitian gerak, pengoperasian mesin atau peralatan, atau penataan fisik. Mereka bisa
+menjadi operator yang sangat teliti, teknisi yang cekatan, atau pengawas kualitas yang jeli. Mereka
+menemukan kepuasan dalam menjalankan tugas fisik dengan akurasi dan mengikuti standar.",13,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,122,123,117,118,needs_review
+CONVENTIONAL_MATEMATIKA_LOGIC,Conventional,Matematika Logic,"Ketika Minat Conventional berpadu dengan Bakat Matematika Logic, kita akan menemukan individu yang
+sangat mahir dalam mengelola, mengorganisir, dan menganalisis informasi atau data secara sistematis, presisi,
+dan logis. Mereka adalah orang-orang yang teliti dalam mengikuti aturan dan prosedur, namun juga mampu
+menerapkan pemikiran analitis dan matematis yang kuat untuk memecahkan masalah, mengoptimalkan
+proses, atau memastikan akurasi data. Mereka menemukan kepuasan dalam sistem yang terstruktur dengan
+baik dan hasil yang akurat.",15,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,124,126,119,121,needs_review
+CONVENTIONAL_LINGUISTIK,Conventional,Linguistik,"Ketika Minat Conventional berpadu dengan Bakat Linguistik, kita akan menemukan individu yang sangat mahir
+dalam mengelola informasi, dokumen, dan komunikasi verbal atau tekstual dengan cara yang sistematis,
+presisi, dan terstruktur. Mereka adalah orang-orang yang teliti dalam penggunaan bahasa, memastikan
+kejelasan, akurasi, dan kepatuhan terhadap standar dalam semua bentuk komunikasi tertulis atau lisan.
+Mereka menemukan kepuasan dalam menyusun dokumen yang rapi, mengklasifikasikan informasi verbal, atau
+memastikan bahwa semua komunikasi mengikuti aturan yang berlaku.",12,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,127,128,122,123,needs_review
+CONVENTIONAL_INTRAPERSONAL,Conventional,Intrapersonal,"Ketika Minat Conventional berpadu dengan Bakat Intrapersonal, kita akan menemukan individu yang mampu
+bekerja secara sistematis dan terstruktur, namun melakukannya dengan didasari oleh refleksi diri yang kuat,
+integritas pribadi, dan fokus pada peningkatan diri atau standar internal. Mereka adalah orang-orang yang
+membawa keteraturan dan presisi pada tugas-tugas, tetapi juga memiliki kesadaran mendalam tentang
+mengapa mereka melakukan itu, memastikan pekerjaan mereka selaras dengan nilai-nilai dan prinsip pribadi.
+Mereka bisa menjadi pengawas kualitas yang berpegang teguh pada standar pribadi yang tinggi, seorang
+auditor yang jujur, atau seorang arsiparis yang sangat teliti karena dedikasi internal.",11,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,129,130,124,125,needs_review
+CONVENTIONAL_INTERPERSONAL,Conventional,Interpersonal,"Ketika Minat Conventional berpadu dengan Bakat Interpersonal, kita akan menemukan individu yang mampu
+membawa keteraturan dan efisiensi pada interaksi dan sistem yang melibatkan banyak orang. Mereka adalah
+orang-orang yang teliti dalam menjalankan prosedur, namun juga memiliki kemampuan untuk berkomunikasi
+secara jelas, membimbing, atau memfasilitasi kerja sama dalam lingkungan yang terstruktur. Mereka
+menemukan kepuasan dalam memastikan bahwa orang-orang bekerja sama secara harmonis dalam kerangka
+aturan dan proses yang jelas.",13,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,131,132,126,127,needs_review
+CONVENTIONAL_NATURALISTIK,Conventional,Naturalistik,"Ketika Minat Conventional berpadu dengan Bakat Naturalistik, kita akan menemukan individu yang mampu
+membawa keteraturan, sistem, dan prosedur yang teliti ke dalam pengelolaan atau studi tentang alam dan
+lingkungan. Mereka adalah orang-orang yang teliti dalam mengamati detail alam, mengklasifikasikan spesies,
+mencatat data lingkungan, atau menerapkan protokol standar dalam kegiatan yang berhubungan dengan alam.
+Mereka menemukan kepuasan dalam menata, mendokumentasikan, dan memelihara sistem alami atau
+buatan yang berhubungan dengan lingkungan.",13,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,133,134,128,129,needs_review
+CONVENTIONAL_VERBAL,Conventional,Verbal,"Ketika Minat Conventional berpadu dengan Bakat Verbal, kita akan menemukan individu yang sangat mahir
+dalam mengelola informasi, dokumen, dan komunikasi verbal atau tekstual dengan cara yang sistematis,
+presisi, dan terstruktur. Mereka adalah orang-orang yang teliti dalam penggunaan bahasa, memastikan
+kejelasan, akurasi, dan kepatuhan terhadap standar dalam semua bentuk komunikasi tertulis atau lisan.
+Mereka menemukan kepuasan dalam menyusun dokumen yang rapi, mengklasifikasikan informasi verbal, atau
+memastikan bahwa semua komunikasi mengikuti aturan yang berlaku.",12,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,135,136,130,131,needs_review
+CONVENTIONAL_SPASIAL,Conventional,Spasial,"Ketika Minat Conventional berpadu dengan Bakat Spasial, kita akan menemukan individu yang mampu
+membawa keteraturan, presisi, dan prosedur sistematis ke dalam pengelolaan atau analisis objek, ruang, dan
+data visual/fisik. Mereka adalah orang-orang yang teliti dalam menata sesuatu di ruang, memahami diagram
+atau peta yang kompleks, atau memastikan bahwa penempatan dan pengaturan fisik mengikuti standar yang
+ketat. Mereka menemukan kepuasan dalam sistem yang tertata rapi secara visual dan fungsional.",6,Ensiklopedia Minat Bakat - SANEDU 2026,BUKU ENSIKLOPEDIA E 1.pdf,137,137,132,132,needs_review
