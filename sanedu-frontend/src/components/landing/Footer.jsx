@@ -11,7 +11,6 @@ const PLATFORM_LINKS = [
 
 const INFO_LINKS = [
   { label: 'Panduan Asesmen', href: '#alur-tes' },
-  // TODO: Ganti href placeholder berikut ke halaman statis resmi saat tersedia
   { label: 'Kebijakan Privasi Siswa', href: '#beranda' },
   { label: 'Pusat Bantuan', href: '#keunggulan' },
   { label: 'Syarat & Ketentuan', href: '#beranda' },
