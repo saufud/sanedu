@@ -8,7 +8,6 @@ import { FullPageLoader } from '@/components/loading';
 import { resolveUserDisplayName } from '@/lib/consultantFormatters';
 import {
   SaneduApiError,
-  USE_MOCK_API,
   clearAuthToken,
   createUser,
   deleteUser,
@@ -162,21 +161,19 @@ export default function AdminDashboard({
       setAuthStatus('checking');
       setAuthError(null);
 
-      if (!USE_MOCK_API) {
-        const token = getAuthToken();
-        if (!token) {
-          setCurrentUser(null);
-          setAuthStatus('redirecting');
-          router.replace('/login');
-          return;
-        }
+      const token = getAuthToken();
+      if (!token) {
+        setCurrentUser(null);
+        setAuthStatus('redirecting');
+        router.replace('/login');
+        return;
       }
 
       try {
         const meRes = await getAuthMe({ signal });
         if (signal.aborted) return;
 
-        const userId = meRes?.user_id ?? (USE_MOCK_API ? meRes?.id : null);
+        const userId = meRes?.user_id ?? null;
         if (!meRes || !userId || !meRes.role) {
           throw new SaneduApiError({
             status: 500,
@@ -210,9 +207,6 @@ export default function AdminDashboard({
           role: meRes.role,
           email: meRes.email || '',
           participant,
-          ...(USE_MOCK_API && meRes.full_name
-            ? { full_name: meRes.full_name }
-            : {}),
         });
         setAuthStatus('authenticated');
       } catch (error) {
@@ -289,10 +283,6 @@ export default function AdminDashboard({
         total_pages:
           res.total_pages || Math.max(1, Math.ceil(total / pageSize)),
       });
-      if (res.summary) {
-        setSessionsSummary(res.summary);
-        setLoadingSummary(false);
-      }
     } catch (error) {
       if (controller.signal.aborted || error?.name === 'AbortError') return;
       if (requestId !== sessionsRequestIdRef.current) return;

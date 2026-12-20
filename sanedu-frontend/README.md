@@ -48,7 +48,6 @@ Antarmuka web untuk **Sanedu**, platform asesmen bakat dan minat (RIASEC) serta 
    | Variabel | Deskripsi | Nilai Default / Contoh |
    | --- | --- | --- |
    | `NEXT_PUBLIC_API_BASE_URL` | Base URL backend API Sanedu (tanpa *trailing slash*) | `https://sanedu-backend-production.up.railway.app/api/v1` |
-   | `NEXT_PUBLIC_API_MODE` | Mode API untuk dashboard konsultan (`live` atau `mock`) | `live` |
 
 3. **Jalankan server development**
 
@@ -81,7 +80,7 @@ src/
 │   ├── loading/        # Skeleton dan loader
 │   ├── results/        # Visualisasi hasil RIASEC & laporan analisis
 │   └── ui/             # Komponen UI reusable (shadcn/ui)
-├── data/               # Data soal statis dan data mock konsultan
+├── data/               # Data soal statis
 └── lib/                # Konfigurasi Axios, klien API Sanedu, dan utilitas
 ```
 

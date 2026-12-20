@@ -163,7 +163,7 @@ Gunakan `.env.local` untuk frontend dan `.env` untuk backend serta layanan AI. S
 
 | Variable | Description |
 | --- | --- |
-| [Frontend](./sanedu-frontend/README.md) · `NEXT_PUBLIC_API_BASE_URL`, `NEXT_PUBLIC_API_MODE` | Gunakan `http://localhost:5000` dan `live`. Klien menambahkan `/api/v1` dan dapat mengakses API jarak jauh jika alamat kosong. |
+| [Frontend](./sanedu-frontend/README.md) · `NEXT_PUBLIC_API_BASE_URL` | Gunakan `http://localhost:5000`. Klien menambahkan `/api/v1` dan dapat mengakses API jarak jauh jika alamat kosong. |
 | [Backend](./sanedu-backend/.env.example) · `DATABASE_URL`, `JWT_SECRET` | Koneksi PostgreSQL pengembangan dan rahasia penandatanganan JWT. |
 | `PORT`, `CORS_ORIGIN` | Port API lokal 5000 dan asal aplikasi web `http://localhost:3000`. |
 | `CONSULTANT_EMAIL`, `CONSULTANT_PASSWORD` | Kredensial awal untuk `seed:consultant`. |

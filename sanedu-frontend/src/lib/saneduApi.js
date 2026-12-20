@@ -6,19 +6,8 @@ import {
   normalizeUserRecord,
 } from './consultantFormatters';
 
-import {
-  MOCK_AUTH_ME_RESPONSE,
-  MOCK_HEALTH_RESPONSE,
-  MOCK_SESSION_DETAILS,
-  MOCK_USERS,
-  toSessionListItem,
-} from '@/data/mockConsultantApi';
-
 export { clearAuthToken, getAuthToken };
 
-export const API_MODE =
-  process.env.NEXT_PUBLIC_API_MODE === 'mock' ? 'mock' : 'live';
-export const USE_MOCK_API = API_MODE === 'mock';
 export const DEFAULT_REQUEST_TIMEOUT_MS = 30000;
 
 /**
@@ -372,64 +361,15 @@ export async function apiRequest(path, options = {}) {
 }
 
 /* ============================================================================
- * In-Memory Mock Store (aktif saat USE_MOCK_API === true)
- * Menjaga seluruh aksi konsultan (review, regenerate, release, user CRUD)
- * tetap konsisten dan sinkron antar-komponen.
- * ========================================================================== */
-
-function cloneData(data) {
-  return JSON.parse(JSON.stringify(data));
-}
-
-let mockSessionsStore = cloneData(MOCK_SESSION_DETAILS);
-let mockUsersStore = cloneData(MOCK_USERS);
-let mockSequenceCounter = 100;
-
-function delay(ms = 220) {
-  return new Promise((resolve) => setTimeout(resolve, ms));
-}
-
-function generateMockParticipantCode() {
-  const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
-  mockSequenceCounter += 1;
-  let code = '';
-  let seed = mockSequenceCounter * 4999 + Date.now();
-  for (let i = 0; i < 6; i += 1) {
-    seed = (seed * 1664525 + 1013904223) % 4294967296;
-    code += alphabet[seed % alphabet.length];
-  }
-  return `SE-${code}`;
-}
-
-function computeSessionKpis(sessions) {
-  return {
-    total: sessions.length,
-    waiting_review: sessions.filter(
-      (s) => s.status === 'scored' && s.result_released_at === null
-    ).length,
-    released: sessions.filter((s) => s.result_released_at !== null).length,
-    in_progress: sessions.filter((s) => s.status === 'in_progress').length,
-  };
-}
-
-/* ============================================================================
  * Service Methods (Kontrak API Sanedu v0.2)
  * ========================================================================== */
 
 export async function getHealth(options = {}) {
-  if (!USE_MOCK_API) {
-    return apiRequest('/health', { auth: false, signal: options.signal });
-  }
-  await delay(120);
-  return cloneData(MOCK_HEALTH_RESPONSE);
+  return apiRequest('/health', { auth: false, signal: options.signal });
 }
 
 export async function getAuthMe(options = {}) {
-  if (!USE_MOCK_API) {
-    return apiRequest('/auth/me', { signal: options.signal });
-  }
-  await delay(120);
-  return cloneData(MOCK_AUTH_ME_RESPONSE);
+  return apiRequest('/auth/me', { signal: options.signal });
 }
 
 export async function getAdminSessions(
@@ -450,101 +390,44 @@ export async function getAdminSessions(
     typeof top_category === 'string' ? top_category.trim() : '';
   const trimmedMajor = typeof major === 'string' ? major.trim() : '';
 
-  if (!USE_MOCK_API) {
-    const raw = await apiRequest('/admin/sessions', {
-      params: {
-        q: trimmedQ || undefined,
-        status: status && status !== 'all' ? status : undefined,
-        released: released && released !== 'all' ? released : undefined,
-        review_status:
-          review_status && review_status !== 'all' ? review_status : undefined,
-        top_category:
-          trimmedTopCategory && trimmedTopCategory !== 'all'
-            ? trimmedTopCategory
-            : undefined,
-        major: trimmedMajor || undefined,
-        page,
-        page_size,
-      },
-      signal: options.signal,
-    });
-
-    const rawItems = Array.isArray(raw?.items) ? raw.items : [];
-    const items = rawItems.map(normalizeSessionListItem).filter(Boolean);
-    const resolvedPageSize =
-      typeof raw?.page_size === 'number' && raw.page_size > 0
-        ? raw.page_size
-        : page_size;
-    const total =
-      typeof raw?.total === 'number' && Number.isFinite(raw.total)
-        ? raw.total
-        : items.length;
-    const totalPages = Math.max(1, Math.ceil(total / resolvedPageSize));
-    const resolvedPage =
-      typeof raw?.page === 'number' && raw.page > 0 ? raw.page : page;
-
-    return {
-      items,
-      total,
-      page: resolvedPage,
-      page_size: resolvedPageSize,
-      total_pages: totalPages,
-    };
-  }
-
-  await delay(180);
-  const query = trimmedQ.toLowerCase();
-  const majorQuery = trimmedMajor.toLowerCase();
-
-  const filtered = mockSessionsStore.filter((session) => {
-    const isReleased = session.result_released_at !== null;
-    if (status !== 'all' && session.status !== status) return false;
-    if (released === 'true' && !isReleased) return false;
-    if (released === 'false' && isReleased) return false;
-    if (review_status !== 'all' && session.ai.review_status !== review_status) {
-      return false;
-    }
-    if (
-      trimmedTopCategory &&
-      trimmedTopCategory !== 'all' &&
-      !(session.top_categories || []).includes(trimmedTopCategory)
-    ) {
-      return false;
-    }
-    if (majorQuery) {
-      const matchesMajor = (session.recommended_majors || []).some((rec) =>
-        (rec.major || '').toLowerCase().includes(majorQuery)
-      );
-      if (!matchesMajor) return false;
-    }
-    if (query) {
-      const matchesName = session.participant.full_name
-        .toLowerCase()
-        .includes(query);
-      const matchesCode = session.participant.participant_code
-        .toLowerCase()
-        .includes(query);
-      if (!matchesName && !matchesCode) return false;
-    }
-    return true;
+  const raw = await apiRequest('/admin/sessions', {
+    params: {
+      q: trimmedQ || undefined,
+      status: status && status !== 'all' ? status : undefined,
+      released: released && released !== 'all' ? released : undefined,
+      review_status:
+        review_status && review_status !== 'all' ? review_status : undefined,
+      top_category:
+        trimmedTopCategory && trimmedTopCategory !== 'all'
+          ? trimmedTopCategory
+          : undefined,
+      major: trimmedMajor || undefined,
+      page,
+      page_size,
+    },
+    signal: options.signal,
   });
 
-  const total = filtered.length;
-  const totalPages = Math.max(1, Math.ceil(total / page_size));
-  const safePage = Math.min(Math.max(1, page), totalPages);
-  const startIndex = (safePage - 1) * page_size;
-  const items = filtered
-    .slice(startIndex, startIndex + page_size)
-    .map((detail) => normalizeSessionListItem(toSessionListItem(detail)))
-    .filter(Boolean);
+  const rawItems = Array.isArray(raw?.items) ? raw.items : [];
+  const items = rawItems.map(normalizeSessionListItem).filter(Boolean);
+  const resolvedPageSize =
+    typeof raw?.page_size === 'number' && raw.page_size > 0
+      ? raw.page_size
+      : page_size;
+  const total =
+    typeof raw?.total === 'number' && Number.isFinite(raw.total)
+      ? raw.total
+      : items.length;
+  const totalPages = Math.max(1, Math.ceil(total / resolvedPageSize));
+  const resolvedPage =
+    typeof raw?.page === 'number' && raw.page > 0 ? raw.page : page;
 
   return {
-    items: cloneData(items),
+    items,
     total,
-    page: safePage,
-    page_size,
+    page: resolvedPage,
+    page_size: resolvedPageSize,
     total_pages: totalPages,
-    summary: computeSessionKpis(mockSessionsStore),
   };
 }
 
@@ -553,14 +436,6 @@ export async function getAdminSessions(
  * sesuai kontrak backend aktual yang tidak mengembalikan objek summary secara langsung.
  */
 export async function getAdminSessionsKpiSummary(options = {}) {
-  if (USE_MOCK_API) {
-    await delay(120);
-    return {
-      summary: computeSessionKpis(mockSessionsStore),
-      hasError: false,
-    };
-  }
-
   const queries = [
     { key: 'total', params: { page: 1, page_size: 1 } },
     {
@@ -626,34 +501,19 @@ export async function getAdminSessionDetail(sessionId, options = {}) {
     });
   }
 
-  if (!USE_MOCK_API) {
-    const raw = await apiRequest(
-      `/admin/sessions/${encodeURIComponent(safeSessionId)}`,
-      { signal: options.signal }
-    );
-    const normalized = normalizeSessionDetail(raw, options.listContext);
-    if (!normalized) {
-      throw new SaneduApiError({
-        status: 500,
-        code: 'INVALID_RESPONSE',
-        message: 'Respons detail sesi dari server tidak sesuai kontrak.',
-      });
-    }
-    return normalized;
-  }
-
-  await delay(160);
-  const found = mockSessionsStore.find(
-    (item) => item.id === safeSessionId || item.session_id === safeSessionId
+  const raw = await apiRequest(
+    `/admin/sessions/${encodeURIComponent(safeSessionId)}`,
+    { signal: options.signal }
   );
-  if (!found) {
+  const normalized = normalizeSessionDetail(raw, options.listContext);
+  if (!normalized) {
     throw new SaneduApiError({
-      status: 404,
-      code: 'NOT_FOUND',
-      message: 'Sesi tes tidak ditemukan.',
+      status: 500,
+      code: 'INVALID_RESPONSE',
+      message: 'Respons detail sesi dari server tidak sesuai kontrak.',
     });
   }
-  return normalizeSessionDetail(cloneData(found), options.listContext);
+  return normalized;
 }
 
 export async function regenerateSessionAi(sessionId) {
@@ -671,138 +531,32 @@ export async function regenerateSessionAi(sessionId) {
     });
   }
 
-  if (!USE_MOCK_API) {
-    const res = await apiRequest(
-      `/admin/sessions/${encodeURIComponent(safeSessionId)}/regenerate`,
-      {
-        method: 'POST',
-      }
-    );
-
-    if (
-      !res ||
-      typeof res !== 'object' ||
-      typeof res.recommendation_id !== 'string' ||
-      !res.recommendation_id.trim()
-    ) {
-      throw new SaneduApiError({
-        status: 500,
-        code: 'INVALID_RESPONSE',
-        message: 'Respons permintaan generate AI dari server tidak valid.',
-      });
+  const res = await apiRequest(
+    `/admin/sessions/${encodeURIComponent(safeSessionId)}/regenerate`,
+    {
+      method: 'POST',
     }
-
-    return {
-      recommendation_id: res.recommendation_id.trim(),
-      status:
-        typeof res.status === 'string' && res.status.trim()
-          ? res.status.trim()
-          : 'pending',
-    };
-  }
-
-  await delay(650);
-  const session = mockSessionsStore.find(
-    (item) => item.id === safeSessionId || item.session_id === safeSessionId
-  );
-  if (!session) {
-    throw new SaneduApiError({
-      status: 404,
-      code: 'NOT_FOUND',
-      message: 'Sesi tes tidak ditemukan.',
-    });
-  }
-  if (session.result_released_at !== null) {
-    throw new SaneduApiError({
-      status: 409,
-      code: 'RESULT_ALREADY_RELEASED',
-      message: SANEDU_ERROR_MESSAGES.RESULT_ALREADY_RELEASED,
-    });
-  }
-  if (session.ai.latest_status === 'pending') {
-    throw new SaneduApiError({
-      status: 409,
-      code: 'AI_ALREADY_PENDING',
-      message: SANEDU_ERROR_MESSAGES.AI_ALREADY_PENDING,
-    });
-  }
-  if (session.status === 'in_progress') {
-    throw new SaneduApiError({
-      status: 409,
-      code: 'SESSION_NOT_SCORED',
-      message: SANEDU_ERROR_MESSAGES.SESSION_NOT_SCORED,
-    });
-  }
-
-  mockSequenceCounter += 1;
-  const nowIso = new Date().toISOString();
-  const hadReview = session.ai.review_status !== 'none';
-  const topTalent = session.scores.find(
-    (item) => item.domain === 'talent' && item.is_top
-  );
-  const topInterest = session.scores.find(
-    (item) => item.domain === 'interest' && item.is_top
   );
 
-  const fallbackRecommendations =
-    session.ai.draft?.recommendations || [
-      {
-        rank: 1,
-        major: 'Teknik Informatika',
-        field: 'Saintek',
-        reason:
-          'Selaras dengan ketajaman penalaran logis dan pemecahan masalah berbasis sistem terstruktur.',
-        related_dimensions: [
-          topTalent?.category || 'LOG',
-          topInterest?.category || 'I',
-          'C',
-        ],
-      },
-      {
-        rank: 2,
-        major: 'Sistem Informasi',
-        field: 'Saintek',
-        reason:
-          'Menghubungkan analisis kebutuhan pengguna dengan perancangan solusi teknologi yang efektif.',
-        related_dimensions: [topTalent?.category || 'LOG', 'INTER', 'I'],
-      },
-      {
-        rank: 3,
-        major: 'Teknik Industri',
-        field: 'Saintek',
-        reason:
-          'Memadukan optimasi proses, analisis data kuantitatif, dan efisiensi operasional.',
-        related_dimensions: ['LOG', 'R', 'C'],
-      },
-    ];
-
-  const refreshedInterpretation = `Pembaruan analisis (${mockSequenceCounter}): Peserta memperlihatkan keunggulan utama pada ${topTalent ? `${topTalent.name} (${topTalent.category})` : 'penalaran analitis'} dan minat dominan ${topInterest ? `${topInterest.name} (${topInterest.category})` : 'investigatif'}. Kombinasi skor ini mengindikasikan kesiapan kuat untuk studi terapan yang menuntut konsistensi analitis, kemandirian belajar, serta pengembangan proyek nyata.`;
-  const nextRecommendationId = `rec_${session.id}_v${mockSequenceCounter}`;
-
-  session.ai = {
-    ...session.ai,
-    latest_status: 'ready',
-    error_code: null,
-    review_outdated: hadReview,
-    draft: {
-      recommendation_id: nextRecommendationId,
-      model_name: 'gemini-2.5-pro',
-      prompt_version: 'v0.2.5',
-      created_at: nowIso,
-      interpretation: refreshedInterpretation,
-      recommendations: fallbackRecommendations,
-    },
-  };
-
-  session.recommended_majors = fallbackRecommendations.map((rec) => ({
-    rank: rec.rank,
-    major: rec.major,
-    field: rec.field,
-  }));
+  if (
+    !res ||
+    typeof res !== 'object' ||
+    typeof res.recommendation_id !== 'string' ||
+    !res.recommendation_id.trim()
+  ) {
+    throw new SaneduApiError({
+      status: 500,
+      code: 'INVALID_RESPONSE',
+      message: 'Respons permintaan generate AI dari server tidak valid.',
+    });
+  }
 
   return {
-    recommendation_id: nextRecommendationId,
-    status: 'pending',
+    recommendation_id: res.recommendation_id.trim(),
+    status:
+      typeof res.status === 'string' && res.status.trim()
+        ? res.status.trim()
+        : 'pending',
   };
 }
 
@@ -840,77 +594,35 @@ export async function reviewRecommendation(
     });
   }
 
-  if (!USE_MOCK_API) {
-    const payload =
-      status === 'rejected'
-        ? { status: 'rejected' }
-        : { status, final_text: trimmedText };
-    const res = await apiRequest(
-      `/admin/recommendations/${encodeURIComponent(safeRecId)}/review`,
-      {
-        method: 'POST',
-        body: payload,
-      }
-    );
-
-    if (
-      !res ||
-      typeof res !== 'object' ||
-      typeof res.review_id !== 'string' ||
-      !res.review_id.trim()
-    ) {
-      throw new SaneduApiError({
-        status: 500,
-        code: 'INVALID_RESPONSE',
-        message: 'Respons penyimpanan tinjauan dari server tidak valid.',
-      });
+  const payload =
+    status === 'rejected'
+      ? { status: 'rejected' }
+      : { status, final_text: trimmedText };
+  const res = await apiRequest(
+    `/admin/recommendations/${encodeURIComponent(safeRecId)}/review`,
+    {
+      method: 'POST',
+      body: payload,
     }
-
-    return {
-      review_id: res.review_id.trim(),
-      status: res.status || status,
-      reviewed_at: res.reviewed_at || null,
-    };
-  }
-
-  await delay(260);
-  const session = mockSessionsStore.find(
-    (item) => item.ai?.draft?.recommendation_id === safeRecId
   );
 
-  if (!session) {
+  if (
+    !res ||
+    typeof res !== 'object' ||
+    typeof res.review_id !== 'string' ||
+    !res.review_id.trim()
+  ) {
     throw new SaneduApiError({
-      status: 404,
-      code: 'NOT_FOUND',
-      message: 'Draf rekomendasi tidak ditemukan.',
+      status: 500,
+      code: 'INVALID_RESPONSE',
+      message: 'Respons penyimpanan tinjauan dari server tidak valid.',
     });
   }
-
-  if (session.result_released_at !== null) {
-    throw new SaneduApiError({
-      status: 409,
-      code: 'RESULT_ALREADY_RELEASED',
-      message: SANEDU_ERROR_MESSAGES.RESULT_ALREADY_RELEASED,
-    });
-  }
-
-  const nowIso = new Date().toISOString();
-  const reviewId = `rev_${safeRecId}`;
-  session.ai.review_status = status;
-  session.ai.review_outdated = false;
-  session.ai.review = {
-    review_id: reviewId,
-    recommendation_id: safeRecId,
-    status,
-    final_text: status === 'rejected' ? null : trimmedText,
-    reviewed_by: MOCK_AUTH_ME_RESPONSE.email,
-    reviewed_at: nowIso,
-  };
 
   return {
-    review_id: reviewId,
-    status,
-    reviewed_at: nowIso,
+    review_id: res.review_id.trim(),
+    status: res.status || status,
+    reviewed_at: res.reviewed_at || null,
   };
 }
 
@@ -929,69 +641,32 @@ export async function releaseSessionResult(sessionId) {
     });
   }
 
-  if (!USE_MOCK_API) {
-    const res = await apiRequest(
-      `/admin/sessions/${encodeURIComponent(safeSessionId)}/release`,
-      {
-        method: 'POST',
-      }
-    );
-
-    if (
-      !res ||
-      typeof res !== 'object' ||
-      typeof res.result_released_at !== 'string' ||
-      !res.result_released_at.trim()
-    ) {
-      throw new SaneduApiError({
-        status: 500,
-        code: 'INVALID_RESPONSE',
-        message: 'Respons rilis hasil dari server tidak valid.',
-      });
+  const res = await apiRequest(
+    `/admin/sessions/${encodeURIComponent(safeSessionId)}/release`,
+    {
+      method: 'POST',
     }
-
-    return {
-      session_id:
-        typeof res.session_id === 'string' && res.session_id.trim()
-          ? res.session_id.trim()
-          : safeSessionId,
-      result_released_at: res.result_released_at,
-    };
-  }
-
-  await delay(300);
-  const session = mockSessionsStore.find(
-    (item) => item.id === safeSessionId || item.session_id === safeSessionId
   );
-  if (!session) {
-    throw new SaneduApiError({
-      status: 404,
-      code: 'NOT_FOUND',
-      message: 'Sesi tes tidak ditemukan.',
-    });
-  }
-  if (session.result_released_at !== null) {
-    throw new SaneduApiError({
-      status: 409,
-      code: 'RESULT_ALREADY_RELEASED',
-      message: SANEDU_ERROR_MESSAGES.RESULT_ALREADY_RELEASED,
-    });
-  }
-  if (session.status === 'in_progress') {
-    throw new SaneduApiError({
-      status: 409,
-      code: 'SESSION_NOT_SCORED',
-      message: SANEDU_ERROR_MESSAGES.SESSION_NOT_SCORED,
-    });
-  }
 
-  const releasedAt = new Date().toISOString();
-  session.result_released_at = releasedAt;
-  session.status = 'reviewed';
+  if (
+    !res ||
+    typeof res !== 'object' ||
+    typeof res.result_released_at !== 'string' ||
+    !res.result_released_at.trim()
+  ) {
+    throw new SaneduApiError({
+      status: 500,
+      code: 'INVALID_RESPONSE',
+      message: 'Respons rilis hasil dari server tidak valid.',
+    });
+  }
 
   return {
-    session_id: safeSessionId,
-    result_released_at: releasedAt,
+    session_id:
+      typeof res.session_id === 'string' && res.session_id.trim()
+        ? res.session_id.trim()
+        : safeSessionId,
+    result_released_at: res.result_released_at,
   };
 }
 
@@ -1001,81 +676,44 @@ export async function getUsers(
 ) {
   const trimmedQ = typeof q === 'string' ? q.trim() : '';
 
-  if (!USE_MOCK_API) {
-    const raw = await apiRequest('/users', {
-      params: {
-        q: trimmedQ || undefined,
-        role: role && role !== 'all' ? role : undefined,
-        page,
-        page_size,
-      },
-      signal: options.signal,
-    });
-
-    const rawData = Array.isArray(raw?.data) ? raw.data : [];
-    const data = rawData.map(normalizeUserRecord).filter(Boolean);
-    const metaPageSize =
-      typeof raw?.meta?.page_size === 'number' && raw.meta.page_size > 0
-        ? raw.meta.page_size
-        : page_size;
-    const metaTotal =
-      typeof raw?.meta?.total === 'number' && Number.isFinite(raw.meta.total)
-        ? raw.meta.total
-        : data.length;
-    const metaTotalPages = Math.max(
-      1,
-      typeof raw?.meta?.total_pages === 'number' && raw.meta.total_pages > 0
-        ? raw.meta.total_pages
-        : Math.ceil(metaTotal / metaPageSize)
-    );
-    const metaPage =
-      typeof raw?.meta?.page === 'number' && raw.meta.page > 0
-        ? raw.meta.page
-        : page;
-
-    return {
-      data,
-      meta: {
-        page: metaPage,
-        page_size: metaPageSize,
-        total: metaTotal,
-        total_pages: metaTotalPages,
-      },
-    };
-  }
-
-  await delay(180);
-  const query = trimmedQ.toLowerCase();
-
-  const filtered = mockUsersStore.filter((user) => {
-    if (role !== 'all' && user.role !== role) return false;
-    if (query) {
-      const matchName = (user.full_name || '').toLowerCase().includes(query);
-      const matchEmail = (user.email || '').toLowerCase().includes(query);
-      const matchCode = (user.participant_code || '')
-        .toLowerCase()
-        .includes(query);
-      if (!matchName && !matchEmail && !matchCode) return false;
-    }
-    return true;
+  const raw = await apiRequest('/users', {
+    params: {
+      q: trimmedQ || undefined,
+      role: role && role !== 'all' ? role : undefined,
+      page,
+      page_size,
+    },
+    signal: options.signal,
   });
 
-  const total = filtered.length;
-  const totalPages = Math.max(1, Math.ceil(total / page_size));
-  const safePage = Math.min(Math.max(1, page), totalPages);
-  const startIndex = (safePage - 1) * page_size;
-  const data = filtered
-    .slice(startIndex, startIndex + page_size)
-    .map(normalizeUserRecord)
-    .filter(Boolean);
+  const rawData = Array.isArray(raw?.data) ? raw.data : [];
+  const data = rawData.map(normalizeUserRecord).filter(Boolean);
+  const metaPageSize =
+    typeof raw?.meta?.page_size === 'number' && raw.meta.page_size > 0
+      ? raw.meta.page_size
+      : page_size;
+  const metaTotal =
+    typeof raw?.meta?.total === 'number' && Number.isFinite(raw.meta.total)
+      ? raw.meta.total
+      : data.length;
+  const metaTotalPages = Math.max(
+    1,
+    typeof raw?.meta?.total_pages === 'number' && raw.meta.total_pages > 0
+      ? raw.meta.total_pages
+      : Math.ceil(metaTotal / metaPageSize)
+  );
+  const metaPage =
+    typeof raw?.meta?.page === 'number' && raw.meta.page > 0
+      ? raw.meta.page
+      : page;
 
   return {
-    data: cloneData(data),
+    data,
     meta: {
-      page: safePage,
-      page_size,
-      total,
-      total_pages: totalPages,
+      page: metaPage,
+      page_size: metaPageSize,
+      total: metaTotal,
+      total_pages: metaTotalPages,
     },
   };
 }
@@ -1090,31 +728,18 @@ export async function getUserById(userId, options = {}) {
     });
   }
 
-  if (!USE_MOCK_API) {
-    const raw = await apiRequest(`/users/${encodeURIComponent(safeUserId)}`, {
-      signal: options.signal,
-    });
-    const normalized = normalizeUserRecord(raw);
-    if (!normalized) {
-      throw new SaneduApiError({
-        status: 500,
-        code: 'INVALID_RESPONSE',
-        message: 'Respons detail pengguna dari server tidak sesuai kontrak.',
-      });
-    }
-    return normalized;
-  }
-
-  await delay(140);
-  const found = mockUsersStore.find((item) => item.id === safeUserId);
-  if (!found) {
+  const raw = await apiRequest(`/users/${encodeURIComponent(safeUserId)}`, {
+    signal: options.signal,
+  });
+  const normalized = normalizeUserRecord(raw);
+  if (!normalized) {
     throw new SaneduApiError({
-      status: 404,
-      code: 'USER_NOT_FOUND',
-      message: SANEDU_ERROR_MESSAGES.USER_NOT_FOUND,
+      status: 500,
+      code: 'INVALID_RESPONSE',
+      message: 'Respons detail pengguna dari server tidak sesuai kontrak.',
     });
   }
-  return normalizeUserRecord(cloneData(found));
+  return normalized;
 }
 
 export async function createUser({ full_name, email, role, password } = {}) {
@@ -1162,51 +787,19 @@ export async function createUser({ full_name, email, role, password } = {}) {
     body.full_name = trimmedFullName;
   }
 
-  if (!USE_MOCK_API) {
-    const raw = await apiRequest('/users', {
-      method: 'POST',
-      body,
-    });
-    const normalized = normalizeUserRecord(raw);
-    if (!normalized) {
-      throw new SaneduApiError({
-        status: 500,
-        code: 'INVALID_RESPONSE',
-        message: 'Respons penambahan pengguna dari server tidak sesuai kontrak.',
-      });
-    }
-    return normalized;
-  }
-
-  await delay(240);
-  const duplicate = mockUsersStore.some(
-    (user) => user.email.toLowerCase() === normalizedEmail
-  );
-  if (duplicate) {
+  const raw = await apiRequest('/users', {
+    method: 'POST',
+    body,
+  });
+  const normalized = normalizeUserRecord(raw);
+  if (!normalized) {
     throw new SaneduApiError({
-      status: 409,
-      code: 'EMAIL_ALREADY_REGISTERED',
-      message: SANEDU_ERROR_MESSAGES.EMAIL_ALREADY_REGISTERED,
+      status: 500,
+      code: 'INVALID_RESPONSE',
+      message: 'Respons penambahan pengguna dari server tidak sesuai kontrak.',
     });
   }
-
-  mockSequenceCounter += 1;
-  const shouldHaveParticipant = role === 'student' || Boolean(trimmedFullName);
-  const newUser = {
-    id: `usr_${role === 'consultant' ? 'con' : 'stu'}_${mockSequenceCounter}`,
-    full_name: shouldHaveParticipant
-      ? trimmedFullName || normalizedEmail.split('@')[0]
-      : null,
-    email: normalizedEmail,
-    role,
-    participant_code: shouldHaveParticipant
-      ? generateMockParticipantCode()
-      : null,
-    created_at: new Date().toISOString(),
-  };
-
-  mockUsersStore = [newUser, ...mockUsersStore];
-  return normalizeUserRecord(cloneData(newUser));
+  return normalized;
 }
 
 export async function updateUser(
@@ -1270,60 +863,19 @@ export async function updateUser(
     body.full_name = trimmedName;
   }
 
-  if (!USE_MOCK_API) {
-    const raw = await apiRequest(`/users/${encodeURIComponent(safeUserId)}`, {
-      method: 'PATCH',
-      body,
-    });
-    const normalized = normalizeUserRecord(raw);
-    if (!normalized) {
-      throw new SaneduApiError({
-        status: 500,
-        code: 'INVALID_RESPONSE',
-        message: 'Respons pembaruan pengguna dari server tidak sesuai kontrak.',
-      });
-    }
-    return normalized;
-  }
-
-  await delay(220);
-  const index = mockUsersStore.findIndex((item) => item.id === safeUserId);
-  if (index === -1) {
+  const raw = await apiRequest(`/users/${encodeURIComponent(safeUserId)}`, {
+    method: 'PATCH',
+    body,
+  });
+  const normalized = normalizeUserRecord(raw);
+  if (!normalized) {
     throw new SaneduApiError({
-      status: 404,
-      code: 'USER_NOT_FOUND',
-      message: SANEDU_ERROR_MESSAGES.USER_NOT_FOUND,
+      status: 500,
+      code: 'INVALID_RESPONSE',
+      message: 'Respons pembaruan pengguna dari server tidak sesuai kontrak.',
     });
   }
-
-  const current = mockUsersStore[index];
-  const nextEmail = body.email || current.email;
-  const duplicate = mockUsersStore.some(
-    (user) => user.id !== safeUserId && user.email.toLowerCase() === nextEmail
-  );
-  if (duplicate) {
-    throw new SaneduApiError({
-      status: 409,
-      code: 'EMAIL_ALREADY_REGISTERED',
-      message: SANEDU_ERROR_MESSAGES.EMAIL_ALREADY_REGISTERED,
-    });
-  }
-
-  const nextRole = body.role || current.role;
-  const nextFullName = body.full_name ?? current.full_name;
-  const updated = {
-    ...current,
-    full_name: nextFullName,
-    email: nextEmail,
-    role: nextRole,
-    participant_code:
-      body.full_name && !current.participant_code
-        ? generateMockParticipantCode()
-        : current.participant_code,
-  };
-
-  mockUsersStore[index] = updated;
-  return normalizeUserRecord(cloneData(updated));
+  return normalized;
 }
 
 export async function deleteUser(userId) {
@@ -1336,26 +888,11 @@ export async function deleteUser(userId) {
     });
   }
 
-  if (!USE_MOCK_API) {
-    const res = await apiRequest(`/users/${encodeURIComponent(safeUserId)}`, {
-      method: 'DELETE',
-    });
-    return {
-      deleted: Boolean(res?.deleted ?? true),
-      id: typeof res?.id === 'string' && res.id.trim() ? res.id.trim() : safeUserId,
-    };
-  }
-
-  await delay(200);
-  const exists = mockUsersStore.some((item) => item.id === safeUserId);
-  if (!exists) {
-    throw new SaneduApiError({
-      status: 404,
-      code: 'USER_NOT_FOUND',
-      message: SANEDU_ERROR_MESSAGES.USER_NOT_FOUND,
-    });
-  }
-
-  mockUsersStore = mockUsersStore.filter((item) => item.id !== safeUserId);
-  return { deleted: true, id: safeUserId };
+  const res = await apiRequest(`/users/${encodeURIComponent(safeUserId)}`, {
+    method: 'DELETE',
+  });
+  return {
+    deleted: Boolean(res?.deleted ?? true),
+    id: typeof res?.id === 'string' && res.id.trim() ? res.id.trim() : safeUserId,
+  };
 }
